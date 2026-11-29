@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "date": "2026-11-28",
-  "generatedAt": "2026-11-28T08:12:37.422Z",
-  "startedAt": "2026-11-28T08:11:41.970Z",
+  "date": "2026-11-29",
+  "generatedAt": "2026-11-29T07:46:58.590Z",
+  "startedAt": "2026-11-29T07:46:03.842Z",
   "source": "arXiv API",
   "maxResultsPerQuery": 100,
   "mode": "rolling-window-incremental",
-  "windowStart": "2026-11-27T06:53:27.303Z",
-  "windowEnd": "2026-11-28T08:11:41.970Z",
+  "windowStart": "2026-11-28T06:12:37.422Z",
+  "windowEnd": "2026-11-29T07:46:03.842Z",
   "historicalPaperCount": 5786,
   "topics": [
     {
