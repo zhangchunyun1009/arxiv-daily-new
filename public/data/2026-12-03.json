@@ -1,0 +1,602 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "generatedAt": "2026-12-02T21:48:48.279Z",
+  "startedAt": "2026-12-02T21:47:52.238Z",
+  "source": "arXiv API",
+  "maxResultsPerQuery": 100,
+  "mode": "rolling-window-incremental",
+  "windowStart": "2026-12-01T14:21:56.994Z",
+  "windowEnd": "2026-12-02T21:47:52.238Z",
+  "historicalPaperCount": 5843,
+  "topics": [
+    {
+      "id": "multimodal-llm-distillation",
+      "name": "多模态大语言模型蒸馏",
+      "papers": [
+        {
+          "id": "http://arxiv.org/abs/2612.02432v1",
+          "title": "OpenEmbed: A Family of Frontier Multimodal Embedding Models with Open Data, Code, and Weights",
+          "summary": "Industry labs offer leading multimodal embedding models only via proprietary APIs (e.g., Google, Amazon, ByteDance) or open weights (e.g., Alibaba, Tencent, NVIDIA), without releasing their full post-training data, recipes, and code. We present OpenEmbed, a family of 0.8B-9B multimodal embedding models with frontier-competitive performance and fully open post-training. Built on Qwen3.5 backbones over 122 datasets (51M curated query-target pairs), our two-stage recipe pairs contrastive learning with decoupled distillation. Across 2B-9B, OpenEmbed matches or approaches leading industry models on MMEB-V2, scoring 81.1 on its 36 image tasks (including a state-of-the-art 97.6 on grounding) and 82.4 on 24 visual-document tasks at 9B. OpenEmbed-2B exceeds the strongest prior fully open 2B model (VLM2Vec-V2) by 14 points on images and 11 on visual documents. OpenEmbed-9B also surpasses public benchmark results for Google, Amazon, and Voyage APIs on DOCCI and ViDoRe V3. Controlled ablations show that broader task coverage, lightweight vision adaptation, explicit page negatives, and decoupled distillation drive these gains. We release our data, code, and weights to support fully reproducible multimodal embedding research.",
+          "published": "2026-12-01T18:58:11Z",
+          "updated": "2026-12-01T18:58:11Z",
+          "authors": [
+            "Yanqing Liu",
+            "Letian Zhang",
+            "Huaxiu Yao",
+            "Zeyu Zheng",
+            "Yuyin Zhou",
+            "Cihang Xie"
+          ],
+          "categories": [
+            "cs.CV",
+            "cs.CL",
+            "cs.IR"
+          ],
+          "pdfUrl": "https://arxiv.org/pdf/2612.02432v1"
+        },
+        {
+          "id": "http://arxiv.org/abs/2612.02025v1",
+          "title": "SIMB: Self-Improving Cross-Modal Distillation via a Mixture-of-Bridges without Forgetting",
+          "summary": "Multimodal large language models (MLLMs) have evolved into Omni MLLMs that understand and generate text, images, and speech. However, extending an existing MLLM with a new modality often causes catastrophic forgetting, degrading its existing capabilities. Moreover, the growing number of input-output modality combinations makes it difficult to collect sufficient paired training data for each combination. As a result, an MLLM extended with new modalities struggles with cross-modal alignment in tasks such as speech-to-image (S2I) generation, where speech-image pairs are scarce, despite better performance on speech-to-text (S2T) and text-to-image (T2I) generation. To address these challenges, we propose SIMB, a Self-Improving Cross-Modal Distillation method via a Mixture-of-Bridges without Forgetting for Omni MLLMs. Its Mixture-of-Bridges (MoB) architecture connects frozen modality experts through separate learnable bridges, enabling new modality combinations without degrading existing capabilities. To extract more informative supervision from limited paired data, Cross-Modal Self-Distillation uses the experts' well-trained pathways as teachers and new cross-modal pathways formed through learnable bridges as students, aligning the students with the teachers' output distributions. Difficulty-Aware Dynamic Self-Augmentation further alleviates data scarcity by generating additional training samples and dynamically selecting those with large teacher-student discrepancies. Extensive experiments show that SIMB preserves existing capabilities, outperforms competing models on data-scarce cross-modal tasks, and matches or surpasses cascaded inference without intermediate text conversion.",
+          "published": "2026-12-01T15:26:45Z",
+          "updated": "2026-12-01T15:26:45Z",
+          "authors": [
+            "Donghwan Chi",
+            "Yongjin Kim",
+            "Erdembileg Davaasuren",
+            "Hyomin Kim",
+            "Seohwan Yun",
+            "Yoonjin Oh",
+            "Min-Jun Kim",
+            "Yu-Jung Heo",
+            "Wonjun Oh",
+            "Sungwoong Kim"
+          ],
+          "categories": [
+            "cs.CV"
+          ],
+          "pdfUrl": "https://arxiv.org/pdf/2612.02025v1"
+        }
+      ]
+    },
+    {
+      "id": "diffusion-models",
+      "name": "扩散模型",
+      "papers": [
+        {
+          "id": "http://arxiv.org/abs/2612.02454v1",
+          "title": "GaussianDiT: 3D Gaussian Scene Generation with Spatial Latent Diffusion",
+          "summary": "Structured latent diffusion can now generate high fidelity single 3D object Gaussians, while practical scene-level counterparts remain limited in scope and fidelity. We present GaussianDiT, a framework for fast generation of indoor 3D Gaussian scenes via diffusion. We first learn a compact and structured full scene Gaussian encoder by leveraging a pretrained 3DGS foundation model in our generative architecture. We thus construct the GaussianVAE with a hierarchical adaptive decoder that can produce varying number of Gaussian primitives in hierarchically decoded cells. Consequently, the number of latents remains limited, and generation becomes tractable with a single flow transformer. Despite this simple design, we enable several generative applications with improved performance and a large speedup. On a corpus of more than 7,000 indoor scenes, GaussianDiT improves geometric coverage from 40.6% to 64.1% over the autoregressive baseline and yields better completions. Compared to the state-of-the-art GaussianGPT, sampling a scene takes roughly two seconds, which is 458x faster.",
+          "published": "2026-12-01T18:59:51Z",
+          "updated": "2026-12-01T18:59:51Z",
+          "authors": [
+            "Runyi Yang",
+            "Mengjiao Ma",
+            "Letian Shi",
+            "Deheng Zhang",
+            "Kanzhi Wu",
+            "Lei Sun",
+            "Luc Van Gool",
+            "Ajad Chhatkuli",
+            "Danda Pani Paudel"
+          ],
+          "categories": [
+            "cs.CV"
+          ],
+          "pdfUrl": "https://arxiv.org/pdf/2612.02454v1"
+        },
+        {
+          "id": "http://arxiv.org/abs/2612.02451v1",
+          "title": "Let the Loop Decide: Training-Free Loop-Guided Caching for Looped Diffusion Transformers",
+          "summary": "Larger diffusion transformers (DiTs) generate higher-quality images at the cost of many more parameters. Looped DiTs avoid this by running a shared group of blocks several times per sampling step. However, their sampling remains slow, since every step runs the full network, including several passes of the shared blocks. Training-free caching methods typically reuse cached results after a warm-up of full steps fixed for all prompts, but on Looped-DiT, we find that different images need different numbers of warm-up steps, so a fixed warm-up wastes full steps on some images and is insufficient for others. We thus propose $LoopCache$, a training-free caching method that lets the loop decide when caching starts. Its adaptive warm-up monitors the loop update, i.e. the total change made by the loop passes, and ends once this update settles. Compared with the output change monitored by existing methods, the loop update better separates images that need a long warm-up from those that need a short one. After the warm-up, a drift-corrected velocity cache reuses the velocity on the skipped steps, which is more accurate than the commonly reused residual, and at each refresh applies a correction that adds back the displacement these steps missed. Neither component requires extra forward passes. At $3.5\\times$ and $4.8\\times$ speed-ups, LoopCache generates images closer to the full model's than existing caching methods and keeps over 99% of the original average score.",
+          "published": "2026-12-01T18:59:37Z",
+          "updated": "2026-12-01T18:59:37Z",
+          "authors": [
+            "Shangye Song",
+            "Yun Sing Koh",
+            "Xinyu Zhang"
+          ],
+          "categories": [
+            "cs.CV"
+          ],
+          "pdfUrl": "https://arxiv.org/pdf/2612.02451v1"
+        },
+        {
+          "id": "http://arxiv.org/abs/2612.02417v1",
+          "title": "Reason2Relight: Relighting Gaussian Scenes with VLM Priors",
+          "summary": "We introduce Reason2Relight, a method that converts any existing 3D Gaussian scene into a relightable representation by inferring materials through vision-language reasoning instead of inverse rendering. Recovering PBR materials from images is highly ambiguous. Inverse rendering requires accurate geometry, which real captures rarely provide, while current diffusion priors estimate roughness and metallicity inconsistently and with a systematic bias. Our key observation is that these two properties are largely semantic: they are approximately constant within an object part and follow from the surface's material and finish. We therefore segment rendered views of the scene into material parts and ask a pretrained vision-language model (VLM) to estimate their roughness and metallicity. With its world knowledge, the VLM is far more accurate than diffusion predictors. To obtain these parts, the VLM audits class-agnostic instance proposals and directs a promptable segmenter to split those that mix materials. We fuse the per-part estimates and diffusion-predicted albedo into per-Gaussian PBR attributes on the fixed geometry, without estimating the original scene illumination. Our method outperforms state-of-the-art inverse rendering approaches in material estimation and relighting across synthetic and real-world scenes, turning Gaussian reconstructions into high-quality relightable assets.",
+          "published": "2026-12-01T18:52:19Z",
+          "updated": "2026-12-01T18:52:19Z",
+          "authors": [
+            "Jonathan Schmidt",
+            "Simon Giebenhain",
+            "Matthias Niessner"
+          ],
+          "categories": [
+            "cs.CV"
+          ],
+          "pdfUrl": "https://arxiv.org/pdf/2612.02417v1"
+        },
+        {
+          "id": "http://arxiv.org/abs/2612.02346v1",
+          "title": "Learned Handed Frames for Chirality-Aware Equivariant Molecular Diffusion",
+          "summary": "Equivariant diffusion models are widely used to generate three-dimensional molecular structures because they respect the rotational symmetry of molecular geometry. Two properties of chiral molecules remain difficult for them: the relative configuration of stereocenters, which sparse message passing struggles to keep consistent across a structure, and the enantiomeric ratio, which reflection-equivariant generation with reflection-invariant inputs forces to be racemic. We introduce learned handed frames (LHF), which condition an equivariant denoiser on a learned right-handed orthonormal frame represented by three ordered auxiliary nodes connected to every atom. The frame lets reflection-equivariant backbones respond to handedness and adds two-hop paths between atoms, while the backbone, its edge rule, and its diffusion objective stay unchanged. A linear-time encoder learns the frame from clean conformations jointly with the denoiser. Generation fixes the frame to the identity without evaluating the encoder, which preserves the data distribution of every rotation-invariant observable. On Chignolin with 30\\% of conformations reflected into the D-enantiomer, LHF improves homochirality and geometric validity over edge-matched controls for all five backbones tested. For EGNN, the homochiral fraction rises from 45.6\\% to 85.2\\% and validity from 12.0\\% to 70.3\\%. All LHF models give L fractions of 67.3--70.6\\% among homochiral samples against a 70\\% target, whereas the reflection-equivariant baselines are nearly racemic.",
+          "published": "2026-12-01T18:07:37Z",
+          "updated": "2026-12-01T18:07:37Z",
+          "authors": [
+            "Chengyi Zhang",
+            "Xuanxi Zhang",
+            "Weizhou Wang"
+          ],
+          "categories": [
+            "cs.LG"
+          ],
+          "pdfUrl": "https://arxiv.org/pdf/2612.02346v1"
+        },
+        {
+          "id": "http://arxiv.org/abs/2612.02234v1",
+          "title": "ENACT: Single-Image Human-Scene Interaction Motion from Language via Foundation-Model Orchestration",
+          "summary": "Given a single image of a room and a text prompt, producing a 3D motion sequence of a virtual person performing the described action is out of reach for existing methods. Scene-conditioned methods need hours of paired (scene, motion, language) capture. Zero-shot methods need a pre-scanned 3D scene. Image-based methods produce only static poses. We propose a training-free pipeline that synthesizes scene-aware human-scene interaction (HSI) motion from a single RGB image and a free-form text prompt, with no HSI-specific training and no pre-scanned 3D scene. The key observation is that every needed capability already exists as a frozen foundation model: the bottleneck is composition, not capability. Our method, ENACT, uses a vision-language model (VLM) for high-level reasoning. The VLM parses the input image and prompt into one structured keyframe per sentence, listing the action verb, the body part, the target object, a six-bin contact yaw, an image-edit prompt, and a foot-grounding flag. The keyframe then drives seven frozen specialists: a monocular 3D model for the scene point cloud, an open-vocabulary segmenter for object localization, a single-view mesh reconstructor for object geometry, an instruction-following image editor for a synthetic interaction image, an image-conditioned human-mesh recoverer for pose initialization, a 2D-grounded 3D contact predictor for object affordance, and a constraint-conditioned motion diffusion model for motion synthesis. Per-keyframe contact poses are optimized under a whole-body diffusion prior, and the motion diffusion model connects successive keyframes into one continuous motion. ENACT achieves the lowest mean and maximum scene penetration and foot sliding among all baselines on a standard HSI benchmark, despite using the least input. It also generalizes to synthetic dataset and in-the-wild phone images, including chained multi-step interactions.",
+          "published": "2026-12-01T17:10:22Z",
+          "updated": "2026-12-01T17:10:22Z",
+          "authors": [
+            "Sreehari Rajan",
+            "Kunal Bhosikar",
+            "Charu Sharma",
+            "Nikos Athanasiou"
+          ],
+          "categories": [
+            "cs.CV",
+            "cs.RO"
+          ],
+          "pdfUrl": "https://arxiv.org/pdf/2612.02234v1"
+        },
+        {
+          "id": "http://arxiv.org/abs/2612.02199v1",
+          "title": "STORK: STeps Or Reduced-precision Kernels?",
+          "summary": "A deployed diffusion model is rarely the model that was trained: quantization, pruning or distillation make it an approximate denoiser, yet it still samples on the schedule tuned for the full-precision (FP) model. We ask whether such a denoiser needs its own schedule, and whether a fixed compute budget is better spent on more reduced-precision steps or on fewer FP steps. We show that the exact strided evidence lower bound (ELBO) of a diffusion sampler is separable across steps, derive the exact change a perturbation of the denoiser causes, and prove that, to leading order in the number of steps, reusing the FP schedule multiplies the schedule-dependent part of the bound by $1+\\mathrm{CV}^2(\\sqrt{\\tilde r})$, where CV is the coefficient of variation and $\\tilde r$ is the slope-corrected ratio of the perturbed to the FP error along the noise axis. The same law holds for masked diffusion language models. The effect on the bound is second order, and in pre-registered experiments on LLaDA-8B, PixArt-$α$ and SDXL, own schedules, ELBO-optimal schedules, a trajectory-matching dynamic program and a joint step-and-precision program give no gain over a fixed hand-designed schedule. At an equal modelled B200 cost on six text-to-image backbones, more steps with 8-bit activations beat fewer FP16 steps in all 12 backbone-weight-width cases, decisively on both KID and PickScore, whereas 4-bit MXFP4 activations lose on PixArt-$α$ and SDXL. The 8-bit advantage holds for three 8-bit quantizers, a smaller budget, a second solver and FID at 5,000 prompts, and narrows as the budget grows, so we state it for the few-step regime. Sampling-free predictors built from forward-error tables do not anticipate these outcomes, and stock PyTorch kernels do not yet realize the modelled cost advantage in wall-clock time.",
+          "published": "2026-12-01T16:48:44Z",
+          "updated": "2026-12-01T16:48:44Z",
+          "authors": [
+            "Arnab Sanyal",
+            "Sandeep P. Chinchali"
+          ],
+          "categories": [
+            "cs.LG",
+            "cs.CV",
+            "stat.ML"
+          ],
+          "pdfUrl": "https://arxiv.org/pdf/2612.02199v1"
+        },
+        {
+          "id": "http://arxiv.org/abs/2612.02055v1",
+          "title": "Looking Back to Forget: Self-Anchored Unlearning Along the Generation Trajectory of Diffusion Language Models",
+          "summary": "Masked diffusion large language models (dLLMs) have advanced rapidly and now perform competitively with autoregressive (AR) models. However, machine unlearning for dLLMs remains underexplored. Most existing unlearning methods are designed for AR models and may not transfer directly. We show that naively adapting gradient ascent (GA) and negative preference optimization (NPO) by replacing the intractable likelihood with its evidence lower bound (ELBO) fails to achieve selective forgetting. The model often collapses into empty outputs and then relearns the forget set together with the retain set. For NPO, this substitution also biases the likelihood ratio by the difference between the Jensen gaps of the model being unlearned and its reference. We remove this bias with Ordered NPO (NPO-Ord), which computes the ratio along a single order that mimics the generation trajectory, and find that it forgets more selectively. Building on these findings, we propose SATU (Self-Anchored Generation-Trajectory Unlearning), which aligns unlearning updates with the model's generation trajectory and uses the predictions of a frozen copy of the model on earlier, more heavily masked states as self-anchored target distributions. These distributions provide plausible alternative predictions that suppress the forgotten answers without requiring any external model. Experiments on TOFU and MUSE News with LLaDA and Dream show that the models unlearned by SATU perform close to models retrained without the forget set on both the forget and retain data.",
+          "published": "2026-12-01T15:36:32Z",
+          "updated": "2026-12-01T15:36:32Z",
+          "authors": [
+            "Ruihao Pan",
+            "Suhang Wang"
+          ],
+          "categories": [
+            "cs.LG",
+            "cs.CL"
+          ],
+          "pdfUrl": "https://arxiv.org/pdf/2612.02055v1"
+        },
+        {
+          "id": "http://arxiv.org/abs/2612.02052v1",
+          "title": "Reusable Latent Reward Interfaces for Diffusion Alignment",
+          "summary": "Reward-based alignment has become a key technique for improving diffusion and flow models. Existing reward models, however, operate on decoded images and recent latent reward models remain tightly coupled to specific generators, requiring repeated large-scale preference training for each diffusion architecture. Consequently, latent reward evaluation has yet to become a reusable infrastructure for alignment. In this work, we target a reusable latent reward interface consisting of LATENT CRITIC and LATENT BRIDGE. LATENT CRITIC predicts human preference directly from noisy diffusion latents using features extracted from a frozen diffusion backbone, enabling decoding-free reward evaluation at arbitrary noise levels with a single forward pass. LATENT BRIDGE further aligns heterogeneous latent spaces to a shared canonical representation without additional preference annotations or retraining of the critic. Together, they amortize the cost of latent reward modeling across both architectures and alignment pipelines, replacing repeated large-scale preference training with inexpensive annotation-free latent adaptation. Experiments on multiple diffusion backbones demonstrate that the proposed framework enables a single frozen critic to be reused across heterogeneous generators for both post-training and inference-time alignment, while achieving up to 1.36 times faster post-training and 1.77 times faster inference without sacrificing alignment quality.",
+          "published": "2026-12-01T15:35:23Z",
+          "updated": "2026-12-01T15:35:23Z",
+          "authors": [
+            "Yuwei Zhang",
+            "Chubin Chen",
+            "Hao Chen",
+            "Zongyan Zhang",
+            "Yonggang Qi"
+          ],
+          "categories": [
+            "cs.LG",
+            "cs.CV"
+          ],
+          "pdfUrl": "https://arxiv.org/pdf/2612.02052v1"
+        },
+        {
+          "id": "http://arxiv.org/abs/2612.01952v1",
+          "title": "Use What Helps, Ignore What Doesn't: Utility-Aware One-Step Diffusion for Reference-Based Super-Resolution",
+          "summary": "Reference-based super-resolution (RefSR) restores a low-quality (LQ) image with an auxiliary reference image. In practice, references are often retrieved and vary in relevance, and some are unrelated distractors. Existing RefSR methods handle such references poorly: they gain little from relevant references, even from the ground truth itself, and irrelevant references degrade the diffusion-based ones. We call this failure reference collapse and quantify it with reference utility, the relative output quality change that the reference brings. A RefSR model should instead gain more from a more relevant reference and completely ignore an irrelevant one. Our utility-aware training takes one expectation-maximization step: it trains every target with the candidate reference that most lowers the model's denoising loss. The model thus selects its own training references and needs no labels of which candidates are relevant. The output of our one-step model URefSR improves as the reference becomes more relevant and is not degraded by irrelevant references. Across four RefSR benchmarks, it also outperforms state-of-the-art methods on most metrics.",
+          "published": "2026-12-01T14:47:01Z",
+          "updated": "2026-12-01T14:47:01Z",
+          "authors": [
+            "Jiachen Jiang",
+            "Tianyu Ding",
+            "Jinxin Zhou",
+            "Huminhao Zhu",
+            "Zhao-Yang Wang",
+            "Junhua Liu",
+            "Zhihui Zhu",
+            "Luming Liang"
+          ],
+          "categories": [
+            "cs.CV",
+            "cs.AI",
+            "cs.LG"
+          ],
+          "pdfUrl": "https://arxiv.org/pdf/2612.01952v1"
+        },
+        {
+          "id": "http://arxiv.org/abs/2612.01950v1",
+          "title": "Physics informed Noise Priors for Conditional Generation of Turbulent Flow Fields",
+          "summary": "Diffusion models have become a leading generative framework for high-fidelity image synthesis. Extending these models to scientific computing (e.g., generation of turbulent and geophysical flow-like fields) presents substantial challenges. Unlike natural images, turbulence obeys strict statistical laws and multiscale physical constraints. Conventional isotropic Gaussian white noise is spatially uncorrelated and has a flat per-mode power spectrum, requiring the denoising network to recover complex multiscale correlations from a structureless state and placing a burden on the denoising process. To overcome these limitations, the Kolmogorov-Spectral Adapted Diffusion (KSA-Diff) model is proposed, introducing a physics informed prior containing the critical spectral information of the target flow into the noise space and consequently embedding physically motivated multiscale spectral structure into the time-varying corruption process to guide conditional generation. Flow-field super resolution and sparse construction across four datasets -- two numerical simulations (Kolmogorov flow and channel flow) and two real-world observational datasets (typhoon thermal-infrared imagery and sea surface current speed fields) show that the physics informed noise outperforms Gaussian and blue noise baselines in MSE (up to 87.52%), radial spectral fidelity (up to 92.59%), and probability density function tracking (up to 26.26%)",
+          "published": "2026-12-01T14:46:26Z",
+          "updated": "2026-12-01T14:46:26Z",
+          "authors": [
+            "Yixuan Tong",
+            "Dong Xu",
+            "Andrea Mazzino",
+            "Jinhan Xie",
+            "Wanxiu Teng",
+            "Hui Li",
+            "Xuerui Mao"
+          ],
+          "categories": [
+            "physics.flu-dyn",
+            "cs.LG"
+          ],
+          "pdfUrl": "https://arxiv.org/pdf/2612.01950v1"
+        }
+      ]
+    },
+    {
+      "id": "test-time-adaptation",
+      "name": "测试时领域自适应",
+      "papers": [
+        {
+          "id": "http://arxiv.org/abs/2612.02443v1",
+          "title": "4DAnything: Generalizable Feed-Forward 4D Reconstruction In-The-Wild",
+          "summary": "We present 4DAnything, a feed-forward generative model that reconstructs complete 4D object geometry, appearance, deformation, and camera-space transformation from casually captured monocular videos. While optimization-based methods can reconstruct dynamic objects from real-world videos, they require costly per-sequence optimization; conversely, feed-forward alternatives enable efficient inference, but learn only from synthetic 4D assets and do not recover the object's camera-space motion, limiting their robustness on real videos. To bridge this gap, 4DAnything adapts a pretrained single-image 3D generative model to video by introducing cross-frame information sharing during generation and decoding to reason about the complete object and its motion, and extends data-driven training to real-world videos reconstructed offline by test-time optimization. First, we preserve the pretrained 3D prior knowledge and reuse the model's self-attention to attend across frames, so that per-frame shape, appearance, and camera-space transformation stay coherent over time and regions visible in one frame inform those occluded in others. Second, the pretrained decoder is adapted to aggregate per-frame latents into a single set of canonical Gaussians and deformations, producing one consistent object with geometry and appearance correspondence across the video. Finally, to learn from diverse real-world data, we run test-time optimization offline to obtain large scale 4D pseudo-ground truth from videos in-the-wild, and use online direct preference optimization to score 4DAnything's own samples, reducing errors inherited from the pseudo-ground truth. Our method demonstrates state-of-the-art reconstruction performance on diverse sequences with complex motion, occlusions, and scene clutter, outperforming prior work on both synthetic and in-the-wild benchmarks. We will publicly release our code, model and data.",
+          "published": "2026-12-01T18:59:13Z",
+          "updated": "2026-12-01T18:59:13Z",
+          "authors": [
+            "Nathalie Claire Chang",
+            "Yehonathan Litman",
+            "Xiaoxuan Ma",
+            "Nicolás Ugrinovic",
+            "Fernando De la Torre",
+            "Kris Kitani",
+            "Shubham Tulsiani"
+          ],
+          "categories": [
+            "cs.CV"
+          ],
+          "pdfUrl": "https://arxiv.org/pdf/2612.02443v1"
+        },
+        {
+          "id": "http://arxiv.org/abs/2612.02360v1",
+          "title": "VMFSTREAM: An Online Memory for Story Discovery That Adapts to the News Stream at Two Time Scales",
+          "summary": "Online story discovery groups news articles into stories as they arrive. We present vmfstream, an online memory operating at two time scales: a one-time offline adaptation of its sentence encoder on the events of a disjoint year, and gradient-free updates of von Mises-Fisher nodes that accumulate and forget sufficient statistics with every incoming article. With one configuration chosen on a development stream and one run per test set, it reaches B-cubed F1 0.899, 0.861 and 0.877 on News14, WCEP18 and WCEP19, above SCStory and HRSTORY on every metric and test set, though with event labels SCStory does not use. It trains nothing on the stream: on one CPU thread it runs three times faster than SCStory on a GPU, with 1.3 MB of state against 260 to 480 MB. To remove the need for labelled development data, it can instead choose its granularity daily from the silhouette of its clusters, reaching the same level at over a hundred times the cost. With nothing trained, it beats every training-free baseline. LLM-generated node narrations let an LLM reader assign held-out articles at least as well as the human summary, though not significantly better than keywords, and 92% of their claims are entailed by the cited exemplars.",
+          "published": "2026-12-01T18:14:17Z",
+          "updated": "2026-12-01T18:14:17Z",
+          "authors": [
+            "Manuel Couto"
+          ],
+          "categories": [
+            "cs.IR",
+            "cs.CL",
+            "cs.LG"
+          ],
+          "pdfUrl": "https://arxiv.org/pdf/2612.02360v1"
+        },
+        {
+          "id": "http://arxiv.org/abs/2612.02073v1",
+          "title": "VesselGDA: Hierarchical Structural Adaptation with Graph-Based Topology Reasoning for Source-Free Cross-Domain Vessel Segmentation",
+          "summary": "Accurate vessel segmentation is clinically important but particularly challenging because vascular structures are sparse, hierarchically organized, and topologically connected, requiring preservation of vessel continuity and branch connectivity. Meanwhile, densely annotated target-domain data are often unavailable in clinical applications, motivating source-free adaptation. However, existing approaches are largely designed for generic segmentation and mainly focus on appearance, feature, or pixel-wise adaptation, with limited ability to preserve vessel-specific hierarchical and topological structures under domain shift. We propose VesselGDA, a hierarchical structure-aware framework for source-free cross-domain vessel segmentation under both Source-Free Unsupervised Domain Adaptation (SFUDA) and strict single-case test-time adaptation (TTA), where uncertainty-aware dense adaptation stabilizes reliable major vessels, while the key Relational Topology Reasoning module constructs a target-specific vessel graph and employs a GNN teacher to reason over connectivity among uncertain vessel candidates, enabling recovery of thin and fragmented branches that are difficult to resolve through pixel-wise adaptation alone; the topology-aware predictions are then distilled into the dense segmentation network for efficient inference. We evaluate VesselGDA across challenging 2D and 3D adaptation scenarios, including Fundus-to-DSA and TOF-MRA-to-SNAP-MRA adaptation, with additional Fundus-to-Fundus experiments. Under both target-set SFUDA and strict single-case TTA, VesselGDA consistently outperforms representative adaptation methods, demonstrating the effectiveness of its hierarchical structural design across different source-free deployment settings. Ablation analyses further validate the complementary roles within this hierarchy.",
+          "published": "2026-12-01T15:42:00Z",
+          "updated": "2026-12-01T15:42:00Z",
+          "authors": [
+            "Haokun Li",
+            "Kaihan Yang",
+            "Haozhong Sun",
+            "Xiaoqi Lin",
+            "Diantong Xie",
+            "Rui Li",
+            "Yan Li",
+            "Pengzhou Kang",
+            "Yongchang Yin",
+            "Ziqiao Lei",
+            "Xiaoming Liu",
+            "Huijun Chen"
+          ],
+          "categories": [
+            "cs.CV"
+          ],
+          "pdfUrl": "https://arxiv.org/pdf/2612.02073v1"
+        },
+        {
+          "id": "http://arxiv.org/abs/2612.01891v1",
+          "title": "TranscribePsy-250M: Pareto-Optimal Multilingual Speech Recognition for On-Device Use",
+          "summary": "In this technical report, we introduce TranscribePsy-250M, a family of compact multilingual speech recognition models for on-device use. TranscribePsy-250M-EU covers 25 European languages and uses CAFE, a feature distillation method with language-routed adapters. TranscribePsy-250M-EU-sub covers the eight languages of Multilingual LibriSpeech (MLS). We also release two on-device builds of each model: an 8-bit (Q8_0) GGUF model and a 6-bit palettized Core ML model for the Apple Neural Engine (ANE). All models are initialized by structured pruning of Parakeet-TDT-0.6B-v3 and trained by knowledge distillation on 564k hours of speech. TranscribePsy-250M-EU reaches a word error rate (WER) of 8.02 on the 16 English and multilingual test sets of the Open ASR Leaderboard, 6.58 on the MLS test sets of eight languages and 21.56 on the Common Voice v25 test sets of 24 languages, ahead of every model of similar size that we evaluate. TranscribePsy-250M-EU-sub lowers the first two to 7.50 and 5.87, and sets the new Pareto frontier of multilingual WER and model size on the official Open ASR Leaderboard. On six phones, the GGUF builds of both models run at a real-time factor of 0.026 to 0.075 and have lower latency and memory than all six other systems we compare. On the ANE, the Core ML build of TranscribePsy-250M-EU runs up to 403 times faster than real time. Compared with a state-of-the-art Core ML model, TranscribePsy-250M-EU-sub-coreml is better on every inference metric we measure. All models are released under the Apache 2.0 license.",
+          "published": "2026-12-01T14:23:23Z",
+          "updated": "2026-12-01T14:23:23Z",
+          "authors": [
+            "Tianchi Liu",
+            "Nicholas Moratelli",
+            "Mohammadreza Zolfaghari",
+            "Khurram Azeem Hashmi",
+            "Rishabh Jain",
+            "Louis Lu",
+            "Chang Dae Park",
+            "Pengfei Wei",
+            "Amril Nazir"
+          ],
+          "categories": [
+            "cs.CL",
+            "cs.AI",
+            "cs.SD"
+          ],
+          "pdfUrl": "https://arxiv.org/pdf/2612.01891v1"
+        }
+      ]
+    },
+    {
+      "id": "automated-essay-scoring",
+      "name": "作文评分",
+      "papers": []
+    },
+    {
+      "id": "knowledge-tracing",
+      "name": "知识追踪",
+      "papers": [
+        {
+          "id": "http://arxiv.org/abs/2612.02353v1",
+          "title": "Autonomous formalisation of finite-dimensional quantum mechanics grounded in axiomatic foundations",
+          "summary": "Formalisation in a proof assistant gives mathematics machine-checked rigour, and artificial intelligence (AI) now performs this autoformalisation at scale. Physics has seen far less of this progress, although it arguably has more to gain. A formal physics library would trace every result back to its foundations, expose the assumptions and approximations that informal derivations leave implicit, catch errors reliably, and give AI-generated physics a verifier that checks not only its mathematics but its consistency with physical principles. Autoformalising a physics library requires more than certifying the mathematical correctness of individual results, as in the recent autoformalisation of new proofs of mathematical conjectures. It must also ensure that the mathematics captures the physical meaning of the source text, distinguish between a physical concept and its mathematical representation, and support practical use cases. We present an agentic AI system that, given only the source text, a mathematical foundation and the postulates of quantum mechanics, autonomously plans, writes, reviews and repairs a Lean 4 library of finite-dimensional quantum mechanics, coordinating its agents through live knowledge graphs. As a proof of concept, we applied the system to the textbook of Nielsen & Chuang. Without human intervention in the content of any item, it formalised 505 of the 509 items within its scope and corrected 24 errors in the book. The same library then served as the foundation for formalising research results beyond the book, including three research papers and 28 landmark theorems. To our knowledge, this is the first fully autonomous, textbook-scale autoformalisation of a field of physics, and the first physics library with a formally enforced postulate layer separating physics from mathematics. The system could be applied to any field of physics with a core of formal postulates.",
+          "published": "2026-12-01T18:11:44Z",
+          "updated": "2026-12-01T18:11:44Z",
+          "authors": [
+            "Weichen Winston Yin",
+            "Jacob M. Taylor",
+            "Dirk R. Englund",
+            "Frank H. L. Koppens"
+          ],
+          "categories": [
+            "quant-ph",
+            "cs.AI",
+            "cs.LO"
+          ],
+          "pdfUrl": "https://arxiv.org/pdf/2612.02353v1"
+        },
+        {
+          "id": "http://arxiv.org/abs/2612.02299v1",
+          "title": "Significant New Applications of AlGaN/Sapphire UV-A/UV-B/UV-C Photonic-and-Optoelectronic Integrated Circuit Chips",
+          "summary": ": This paper proposes and analyzes significant new applications of AlGaN/sapphire photonic integrated circuits (PICs) and optoelectronic integrated chips that operate within the UV wavelength range that extends from 210 nm to 400 nm. Experimental work has already established that AlGaN UV LEDs and photodetectors are commercial, and that UV laser diodes, AlN electro-optical modulators and nonlinear optical devices have been demonstrated. Also, the work that is underway at several laboratories to reduce the UV-C propagation loss of AlN waveguides suggests that low loss can be achieved by employing the thin-film starting material of annealed, low-defect wurtzite AlN grown upon C-plane (0001)-oriented sapphire. Assuming that low loss results are obtained, this paper details that the AlGaN/sapphire PICs become, to our knowledge, the only platform that can emit, guide, modulate, wavelength-convert and detect light on one chip from about 210 to 400 nm. That combination opens applications that Silicon, Silicon Nitride and Alumina photonics cannot reach alone. This paper identifies ten significant opportunities in four areas: (1) Communications: solar-blind, non-line-of-sight UV-C networking; optical wireless links that also disinfect; (2) Computing: quantum frequency conversion; denser optical computing; tools for making chips; (3) Timing and navigation: chip-scale UV optical atomic clock; (4) Other areas: harsh-environment photonics; medical light delivery; on-chip photochemistry; self-testing point-of-use water treatment. Also proposed in the paper is a practical route to optoelectronic integration, consisting of tiny electronic IC chiplets bonded to the sapphire and wired to active photonics by metal traces.",
+          "published": "2026-12-01T17:43:57Z",
+          "updated": "2026-12-01T17:43:57Z",
+          "authors": [
+            "Richard Soref"
+          ],
+          "categories": [
+            "physics.optics"
+          ],
+          "pdfUrl": "https://arxiv.org/pdf/2612.02299v1"
+        },
+        {
+          "id": "http://arxiv.org/abs/2612.02135v1",
+          "title": "ImCDN: Distributed Lifelong Learning for Cooperative 360 Video Content Delivery Networks",
+          "summary": "Immersive 360 video streaming in content delivery networks requires joint management of viewport-dependent content, heterogeneous edge resources, and shared network capacity. This paper presents ImCDN, an end-to-end cooperative content delivery framework that integrates field-of-view (FoV)-aware predictive pushing, edge caching and computation, request association, and adaptive multi-hop routing and bandwidth allocation. A unified content-to-flow formulation captures the coupling between fine-grained content decisions and the resulting push, fetch, and delivery flows competing for shared link capacity. We develop an integrated optimization-and-learning approach that combines tailored optimization methods for content pushing and request association with decentralized multi-agent learning for caching, routing, and resource allocation. As changes in content popularity, viewport demand, and resource availability can degrade learned policies, we develop DDELLA, a distributed lifelong-learning mechanism that enables knowledge retention and reuse among related edge servers while preserving local adaptation. Moreover, we derive efficient knowledge-basis updates that exploit a diagonal-curvature approximation to decompose the optimization into independent low-dimensional subproblems. Evaluations using real 360 head-tracking traces across three heterogeneous edge communities show that ImCDN reduces origin traffic, quality-of-experience (QoE) penalty, and request completion time by up to 62%, 49%, and 54%, respectively, compared with a caching-and-computation baseline using predefined pushing, association, and routing. In addition, ImCDN consistently reduces origin traffic while achieving comparable or higher edge-assisted hit rates compared with established alternatives for each component.",
+          "published": "2026-12-01T16:13:32Z",
+          "updated": "2026-12-01T16:13:32Z",
+          "authors": [
+            "Ning Wang",
+            "Beatriz Lorenzo",
+            "Sumudu Samarakoon",
+            "Bing Liu"
+          ],
+          "categories": [
+            "cs.NI"
+          ],
+          "pdfUrl": "https://arxiv.org/pdf/2612.02135v1"
+        }
+      ]
+    },
+    {
+      "id": "prompt-learning",
+      "name": "提示学习",
+      "papers": [
+        {
+          "id": "http://arxiv.org/abs/2612.02199v1",
+          "title": "STORK: STeps Or Reduced-precision Kernels?",
+          "summary": "A deployed diffusion model is rarely the model that was trained: quantization, pruning or distillation make it an approximate denoiser, yet it still samples on the schedule tuned for the full-precision (FP) model. We ask whether such a denoiser needs its own schedule, and whether a fixed compute budget is better spent on more reduced-precision steps or on fewer FP steps. We show that the exact strided evidence lower bound (ELBO) of a diffusion sampler is separable across steps, derive the exact change a perturbation of the denoiser causes, and prove that, to leading order in the number of steps, reusing the FP schedule multiplies the schedule-dependent part of the bound by $1+\\mathrm{CV}^2(\\sqrt{\\tilde r})$, where CV is the coefficient of variation and $\\tilde r$ is the slope-corrected ratio of the perturbed to the FP error along the noise axis. The same law holds for masked diffusion language models. The effect on the bound is second order, and in pre-registered experiments on LLaDA-8B, PixArt-$α$ and SDXL, own schedules, ELBO-optimal schedules, a trajectory-matching dynamic program and a joint step-and-precision program give no gain over a fixed hand-designed schedule. At an equal modelled B200 cost on six text-to-image backbones, more steps with 8-bit activations beat fewer FP16 steps in all 12 backbone-weight-width cases, decisively on both KID and PickScore, whereas 4-bit MXFP4 activations lose on PixArt-$α$ and SDXL. The 8-bit advantage holds for three 8-bit quantizers, a smaller budget, a second solver and FID at 5,000 prompts, and narrows as the budget grows, so we state it for the few-step regime. Sampling-free predictors built from forward-error tables do not anticipate these outcomes, and stock PyTorch kernels do not yet realize the modelled cost advantage in wall-clock time.",
+          "published": "2026-12-01T16:48:44Z",
+          "updated": "2026-12-01T16:48:44Z",
+          "authors": [
+            "Arnab Sanyal",
+            "Sandeep P. Chinchali"
+          ],
+          "categories": [
+            "cs.LG",
+            "cs.CV",
+            "stat.ML"
+          ],
+          "pdfUrl": "https://arxiv.org/pdf/2612.02199v1"
+        },
+        {
+          "id": "http://arxiv.org/abs/2612.02171v1",
+          "title": "Level-Set-Guided CNN-Based Segmentation of CTPA Scans for Pulmonary Emboli Extraction",
+          "summary": "Pulmonary embolism (PE) is a severe cardiovascular condition that requires prompt and accurate diagnosis to prevent life-threatening complications. Computed tomography pulmonary angiography (CTPA) is the primary imaging modality for PE diagnosis. However, the manual analysis of CTPA scans remains challenging due to high anatomical variability, low contrast, and limited annotated data. Recent advances in deep learning (DL) have shown promise in automating CTPA image segmentation for PE boundary extraction. However, challenges remain, associated with the small size of PE and the associated class imbalance within CTPA scans, as well as with the generalization capability that is affected by limited available annotations. In this work, we introduce a DL-based segmentation method that integrates a novel loss function variant, the adaptive level-set (ALS) loss, which encompasses spatial and boundary information. The ALS loss aids the model to cope with the small size of PE and the associated class imbalance within CTPA images, whereas it acts as an inherent noise filtering mechanism and strengthens generalization capability. The experimental evaluation, conducted on public PE datasets, demonstrates that the proposed method achieves enhanced segmentation performance and generalization capability, when compared to state-of-the-art methods.",
+          "published": "2026-12-01T16:33:53Z",
+          "updated": "2026-12-01T16:33:53Z",
+          "authors": [
+            "Dimitra-Christina Koutsiou",
+            "Michalis Savelonas",
+            "Foteini Malli",
+            "Dimitris Iakovidis"
+          ],
+          "categories": [
+            "cs.CV",
+            "cs.LG"
+          ],
+          "pdfUrl": "https://arxiv.org/pdf/2612.02171v1"
+        },
+        {
+          "id": "http://arxiv.org/abs/2612.02142v1",
+          "title": "Late Activation: A Better Reward-Diversity Trade-off for RL-Tuned Flow Models",
+          "summary": "Online reinforcement learning (RL) has become a standard way to align text-to-image flow models with human preferences, but it erodes a property users value as much as quality: variety. After RL tuning, the images for one prompt converge on one composition; on SD3.5-Medium tuned with DiffusionNFT, held-out CLIP diversity falls to 38% of the base model's. Rather than retrain with a new objective, as most existing remedies do, we ask where along the sampling path diversity is lost and whether the reward needs that loss. Switching the adapter off by noise level reveals a sharp asymmetry: the collapse happens in the first few high-noise steps, where the adapter steers every seed toward the same layout, while the reward added there is largely redundant, since later steps recover it from the base model's own composition. Training needs these steps; sampling does not. We therefore propose late activation: the base model composes the image and hands over to the adapter below a noise level τ, with no retraining and no extra network evaluations. It keeps 96% of NFT's reward gain with 25% higher CLIP diversity and 23% less drift, beats early stopping and velocity or LoRA-weight scaling at matched reward, matches annealed guidance at half its sampling time, and holds across three rewards and four RL methods. Paired with a stronger training tilt, it improves on default NFT in reward and diversity at once, over ten training seeds per arm. Our noise-level attribution also offers a simple diagnostic of where RL tuning gains reward and loses diversity.",
+          "published": "2026-12-01T16:18:17Z",
+          "updated": "2026-12-01T16:18:17Z",
+          "authors": [
+            "Runguo Li",
+            "Zijia Wang",
+            "Minglei Wang",
+            "Aizierjiang Aiersilan",
+            "Liang He",
+            "Xi Xiao",
+            "Zixia Wang",
+            "Dezhen Lu",
+            "Qingpo Wu"
+          ],
+          "categories": [
+            "cs.LG",
+            "cs.CV"
+          ],
+          "pdfUrl": "https://arxiv.org/pdf/2612.02142v1"
+        },
+        {
+          "id": "http://arxiv.org/abs/2612.02047v1",
+          "title": "ReliableSAM-RS: Learning When and How to Repair Remote Sensing Masks",
+          "summary": "Bounding-box prompts enable Segment Anything Models to generate instance masks in remote sensing images, yet these masks often contain incomplete interiors, merged regions, and excess foreground along boundaries. Reliable correction requires both locating spatial errors and deciding whether a proposed edit improves the current mask. We present ReliableSAM-RS, a framework for diagnosis, refinement, and selection built on frozen SAM2.1 with 1.46M trainable parameters. A hierarchical reliability estimator assesses instance-level quality and predicts spatial errors. Guided by this evidence, a directional refiner generates gated additions and removals in mask logits. An action-value selector then compares six candidate masks through predicted gain quantiles and degradation probabilities. Across iSAID, NWPU VHR-10, and two WHU-Mix test sets, ReliableSAM-RS improves mean instance IoU by 3.6% to 9.7% relative to SAM2 using identical ground-truth box prompts. With boxes from the DINO and YOLO26m object detectors, refinement increases the cascaded system's mask AP for both detectors on all four evaluation sets. Fixed-candidate experiments show that the learned refiner achieves a larger mean gain than oracle selection among five SAM-only masks. In GT-box ROI evaluations, risk-aware selection reduces degradation rates by more than 50% compared with unconditional refinement while retaining at least 92.3% of its mean gain. These results establish diagnosis, directional correction, and candidate-relative selection as complementary components for improving remote sensing instance masks.",
+          "published": "2026-12-01T15:34:02Z",
+          "updated": "2026-12-01T15:34:02Z",
+          "authors": [
+            "Youlin Li",
+            "Hongjie He",
+            "Yu Li",
+            "Tianlong Liang",
+            "Jingyu Zhao",
+            "Jonathan Li"
+          ],
+          "categories": [
+            "cs.CV"
+          ],
+          "pdfUrl": "https://arxiv.org/pdf/2612.02047v1"
+        },
+        {
+          "id": "http://arxiv.org/abs/2612.01964v1",
+          "title": "MySAM: Inverting Any Object Identity into the Prompt Space of SAM3",
+          "summary": "We address personalized segmentation, where given a single reference image with a masked object, the goal is to segment all objects sharing its identity in a new image, and nothing when it is absent. SAM3, the most capable segmentation foundation model, does not support this task since language cannot always describe what sets an object apart from its look-alikes. We show that the prompt space of SAM3, though trained with semantic supervision, can encode object identity. We introduce MySAM, which inverts the masked reference into prompt embeddings of a frozen SAM3, without additional pre-training on labeled object identities; optimization runs once per reference object, and each test image needs one forward pass. Augmented views of the reference alone are not enough to learn the discrimination of the object from its look-alikes. The key is hard but diverse negatives, retrieved from unlabeled images, which steer MySAM from the object's semantics to its identity. MySAM sets a new state of the art on the largest personalized segmentation benchmark to date, the first to include hard negatives, i.e. images with look-alikes present and the object absent.",
+          "published": "2026-12-01T14:51:58Z",
+          "updated": "2026-12-01T14:51:58Z",
+          "authors": [
+            "Tilemachos Aravanis",
+            "Bill Psomas",
+            "Giorgos Kordopatis-Zilos",
+            "Giorgos Tolias"
+          ],
+          "categories": [
+            "cs.CV"
+          ],
+          "pdfUrl": "https://arxiv.org/pdf/2612.01964v1"
+        },
+        {
+          "id": "http://arxiv.org/abs/2612.01956v1",
+          "title": "Does Stronger CLIP Generalization Transfer to Zero-Shot Anomaly Detection?",
+          "summary": "CLIP-based zero-shot anomaly detection (ZSAD) uses pretrained image-text representations to identify anomalous images and localize defects without training on target-domain data. CLIP offers diverse pretrained backbones, but their AD performance is difficult to assess without target anomaly labels. This motivates selecting backbones with stronger generalization capability, assuming that they also achieve better AD performance. However, existing ZSAD methods have primarily focused on improving AD performance using specific backbones, leaving this assumption largely unexamined. We term this cross-backbone rank correlation the Generalization-AD Trend and show that existing ZSAD methods do not consistently exhibit a positive trend, with some even showing the opposite trend. To address this inconsistency, we propose TrendAD to strengthen this rank correlation while improving AD performance. TrendAD preserves CLIP's global image representation, recovers spatially informative final-layer patch features, and complements them with intermediate-layer features through closed-form orthogonal alignment. It learns only separate text decision axes for anomaly detection and localization through lightweight prompt optimization using our Text-Axis Margin Loss. Across nine CLIP ViT backbones and six AD datasets, TrendAD achieves the highest Spearman rank correlations among the compared methods for anomaly detection (0.85) and localization (0.93) while attaining competitive AD performance. These results suggest that, with TrendAD, public benchmark performance can guide backbone selection in ZSAD without target anomaly labels. Code will be available at https://github.com/jinwwo/TrendAD.",
+          "published": "2026-12-01T14:48:34Z",
+          "updated": "2026-12-01T14:48:34Z",
+          "authors": [
+            "Jinwoo Jang",
+            "Jaehyuk Heo",
+            "Pilsung Kang"
+          ],
+          "categories": [
+            "cs.CV"
+          ],
+          "pdfUrl": "https://arxiv.org/pdf/2612.01956v1"
+        }
+      ]
+    },
+    {
+      "id": "industrial-anomaly-detection",
+      "name": "工业异常检测",
+      "papers": []
+    },
+    {
+      "id": "adversarial-attacks",
+      "name": "对抗攻击",
+      "papers": [
+        {
+          "id": "http://arxiv.org/abs/2612.02318v1",
+          "title": "AETHON: Deterministic Pre-Inference Defense for LLM Prompt Injection",
+          "summary": "Pre-inference defenses provide a lightweight and model-agnostic approach to mitigating prompt injection attacks in Large Language Model (LLM) applications. However, their practical reliability depends not only on detecting adversarial inputs, but also on preserving legitimate requests across heterogeneous data distributions. This paper investigates this challenge through AETHON, a deterministic pre-inference middleware combining rule-based detection with a calibrated TF-IDF/logistic-regression classifier. We extend the analysis of a previously reported experimental evaluation comprising 546 training prompts, 116 calibration prompts, and 7,064 external observations across four benchmarks, without introducing new model inference or experimental runs. Despite achieving an AUROC of 0.9515 on validation data, the detector exhibited substantial degradation under distribution shift, reaching an external macro AUROC of 0.5500. At the selected operating threshold, AETHON achieved a dataset-macro true-positive rate of 0.8098, accompanied by a false-positive rate of 0.6924. Moreover, 69.9% of benign NotInject prompts were incorrectly rejected, while the heuristic layer provided no additional detections beyond the supervised classifier. By distinguishing dataset-macro from pooled evaluation, examining the contribution of individual detection layers, and characterizing threshold-transfer failures, this study exposes critical limitations of conventional guardrail evaluation. The findings establish practical requirements for calibration governance, false-positive control, and reproducible security assessment, positioning AETHON as an efficient and auditable experimental framework while demonstrating why deployment readiness cannot be inferred from computational efficiency or in-domain detection performance alone.",
+          "published": "2026-12-01T17:52:02Z",
+          "updated": "2026-12-01T17:52:02Z",
+          "authors": [
+            "Leonardo Bruscagini de Lima",
+            "Jorge Valverde-Rebaza",
+            "Alexandre de Barros Barreto",
+            "Yuzo Iano"
+          ],
+          "categories": [
+            "cs.CR",
+            "cs.AI",
+            "cs.CL"
+          ],
+          "pdfUrl": "https://arxiv.org/pdf/2612.02318v1"
+        },
+        {
+          "id": "http://arxiv.org/abs/2612.02212v1",
+          "title": "Enhancing Transferability of Targeted Adversarial Attacks for Object Detection",
+          "summary": "Safety-critical object detection systems based on deep neural networks can be compromised by adversarial examples, which are inputs altered by small, bounded perturbations. Beyond affecting a single model, these perturbations can also transfer from a source model to deceive unknown detectors. In this work, we focus on targeted misclassification, which allows attackers to introduce specific malicious behaviours into the system. To generate transferable attacks, current methods rely on surrogate ensembling or loss engineering, and still transfer poorly across architectures, e.g., from CNN-based to Transformer-based detectors. In image classification, input transformations used as data augmentations improve the transferability of adversarial examples, but they have rarely been used for targeted attacks on detectors. To bridge these domains, we propose GSOD (Grid Shuffling for Object Detection), a targeted misclassification attack that adapts block-shuffling input transformations from classification to object detection. GSOD randomly shuffles the cells of a fixed uniform grid, with a new permutation for each view, and slices the bounding-box targets along the grid lines so that they move with their cells. Each view breaks the global scene layout while keeping valid, axis-aligned localization targets. This is meant to push the perturbation toward local object features rather than scene context. On PASCAL VOC, GSOD transfers the target class to more unseen detectors than prior targeted attacks. On both PASCAL VOC and MS COCO, it also causes the largest drop in detection performance (mAP and mAR) among the targeted attacks and input transformations we evaluate. Additionally, we provide insights into adapting classification-based transformations and composing ensembles for black-box attacks. Code is available at https://github.com/CEA-LIST/GSOD.",
+          "published": "2026-12-01T16:57:01Z",
+          "updated": "2026-12-01T16:57:01Z",
+          "authors": [
+            "Alexis Winter",
+            "Romaric Audigier",
+            "Angélique Loesch",
+            "Bertrand Luvison"
+          ],
+          "categories": [
+            "cs.CV"
+          ],
+          "pdfUrl": "https://arxiv.org/pdf/2612.02212v1"
+        },
+        {
+          "id": "http://arxiv.org/abs/2612.02148v1",
+          "title": "Feature Suppression for Black-Box Vanishing Adversarial Attack in Object Detection",
+          "summary": "Although deployed in real-world systems, object detection architectures remain vulnerable to adversarial examples. In black-box settings, attack transferability is generally limited when transferring across different network architectures. Although adversarial transferability is investigated for untargeted degradation or targeted misclassification, vanishing attacks that erase all detections remain understudied. Generating these attacks is difficult due to the architectural diversity of task heads. In this paper, we propose Feature Suppression for Vanishing (FS-V), a head-agnostic attack that forces detection disappearance on unseen victim models. Instead of optimizing head-level losses, FS-V minimizes intermediate backbone activations to suppress the shared feature representation space, avoiding task head overfitting. Through evaluations on MS COCO, we show that FS-V improves black-box transferability, especially in cross-architecture settings, compared to head-centric attacks. As a byproduct, we show that backbone-level feature activation suppression is task-head-independent, achieving vanishing when separately applied to instance segmentation, panoptic segmentation, and human pose estimation without task-specific heads. Code is available at https://github.com/CEA-LIST/FS-V.",
+          "published": "2026-12-01T16:21:36Z",
+          "updated": "2026-12-01T16:21:36Z",
+          "authors": [
+            "Alexis Winter",
+            "Romaric Audigier",
+            "Angélique Loesch",
+            "Bertrand Luvison"
+          ],
+          "categories": [
+            "cs.CV"
+          ],
+          "pdfUrl": "https://arxiv.org/pdf/2612.02148v1"
+        },
+        {
+          "id": "http://arxiv.org/abs/2612.01937v1",
+          "title": "Different Threats Leave Different Traces: Conformal Multi-Expert Detection of Adversarial Attacks on Detection Transformers",
+          "summary": "Whole-image perturbations and adversarial patches can make detection transformers, such as DETR and its high-performance successor DINO, miss or fabricate objects. We find that the two threats leave traces in different parts of the detector. Whole-image perturbations displace the decoder queries, whereas patch-induced shifts are near-orthogonal or opposite to them, so classifiers trained on whole-image attacks detect withheld patches poorly, although a patch remains visible as local texture in the backbone features. We therefore propose a detector built from experts that each operate where the attack leaves its trace. Scoring every decoder query, including the no-object queries, against a clean class-conditional density detects whole-image attacks without any attack data. A gated-attention set classifier (GASC) over the same queries detects whole-image attack families withheld from training at 0.970-0.983. For patches, a texture-anomaly expert compares backbone features with clean features, and a re-encoding expert measures how the output changes under JPEG re-encoding, both fitted on clean images only. Finally, our conformal multi-expert detector (CMED) fuses the experts and the GASC in one test with a preset clean false-alarm rate. On KITTI and BDD100K, CMED detects withheld patch families and unseen patch instances at 0.818-0.966 and 0.951-0.994 AUROC, respectively, and keeps whole-image detection at 0.967-0.986. On paired test images it outperforms the patch defenses PAD, NutNet and Jedi in every setting, and the diffusion-based EPS-AD on every patch setting. EPS-AD scores higher only on BDD100K perturbations of one grey level, at the cost of oversensitivity to random noise of the same budget; with noise as a second negative class, CMED is better in all six one-grey-level settings. CMED also detects attacks on DINO (0.947-0.954) with no attack generated on it.",
+          "published": "2026-12-01T14:42:28Z",
+          "updated": "2026-12-01T14:42:28Z",
+          "authors": [
+            "Amirhossein Nazeri",
+            "Pierluigi Pisu"
+          ],
+          "categories": [
+            "cs.CV",
+            "cs.AI"
+          ],
+          "pdfUrl": "https://arxiv.org/pdf/2612.01937v1"
+        }
+      ]
+    }
+  ]
+}
