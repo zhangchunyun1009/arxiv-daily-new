@@ -2,6 +2,13 @@
   "schemaVersion": 1,
   "dates": [
     {
+      "date": "2026-12-10",
+      "generatedAt": "2026-12-10T14:41:12.926Z",
+      "topicCount": 8,
+      "paperCount": 29,
+      "path": "/data/2026-12-10.json"
+    },
+    {
       "date": "2026-12-09",
       "generatedAt": "2026-12-09T11:47:37.545Z",
       "topicCount": 8,
