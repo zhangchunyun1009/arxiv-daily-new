@@ -1,0 +1,832 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-11T15:30:20.696Z",
+  "startedAt": "2026-12-11T15:29:22.388Z",
+  "source": "arXiv API",
+  "maxResultsPerQuery": 100,
+  "mode": "rolling-window-incremental",
+  "windowStart": "2026-12-10T12:41:12.926Z",
+  "windowEnd": "2026-12-11T15:29:22.388Z",
+  "historicalPaperCount": 6021,
+  "topics": [
+    {
+      "id": "multimodal-llm-distillation",
+      "name": "多模态大语言模型蒸馏",
+      "papers": [
+        {
+          "id": "http://arxiv.org/abs/2612.17316v1",
+          "title": "VOLT: 3D Medical Foundation Model for Volumetric Latent Tokenization",
+          "summary": "Medical foundation model (FM) development faces a critical trade-off between semantically aligned multimodal models constrained by paired data and scalable scan-only models with weaker clinical grounding, compounded by volumetric anisotropy and the scarcity of paired scan-text data. To bridge this gap, we introduce VOLT, a 3D medical FM for high-fidelity volumetric tokenization trained through a two-stage report-free pretraining strategy. Stage-1 learns robust through-plane priors through Depth Shuffle reconstruction and discretizes latents into compact codewords using the proposed Additive Binary Spherical Quantization (ABSQ) module. Stage-2 aligns these representations with clinical semantics through patch-consistency matching and distillation from a frozen vision-language teacher pretrained on scan-text pairs, without requiring paired reports for VOLT's own training scans. VOLT yields semantically structured representations that transfer effectively across segmentation, classification, visual question answering (VQA), report generation, and synthetic data generation. Compared with MedVAE, VOLT improves volumetric reconstruction PSNR by 4.19 dB. Under matched downstream protocols with frozen visual encoders, VOLT improves BTCV Dice by 6.30 points, reduces HD95 by 2.47, increases closed-ended VQA accuracy by 1.47 percentage points, and improves report-generation BLEU by 1.65 points.",
+          "published": "2026-12-10T18:57:09Z",
+          "updated": "2026-12-10T18:57:09Z",
+          "authors": [
+            "Gayatri Deshmukh",
+            "Onkar Susladkar",
+            "Kiet A. Nguyen",
+            "Muntasir Wahed",
+            "Halil Ertugrul Aktas",
+            "Gorkem Durak",
+            "Ismini Lourentzou",
+            "Ulas Bagci"
+          ],
+          "categories": [
+            "cs.CV"
+          ],
+          "pdfUrl": "https://arxiv.org/pdf/2612.17316v1"
+        }
+      ]
+    },
+    {
+      "id": "diffusion-models",
+      "name": "扩散模型",
+      "papers": [
+        {
+          "id": "http://arxiv.org/abs/2612.17346v1",
+          "title": "Code as Pixels: Language Model Programs for Better Image Diffusion",
+          "summary": "Traditional computer graphics separates building a scene's layout and geometry from rendering it into pixels. By contrast, diffusion and flow-matching models dominate image generation and editing, yet struggle with text, layout, and structure. Natural language prompts cannot specify exact glyphs, counts, or spatial coordinates. Prior work steers generation in latent space via inversion, velocity editing, or attention manipulation, yet entangled latent representations remain hard to control. We argue that precise control belongs instead in explicit pixel space, and introduce Code as Pixels, a training-free framework that guides image diffusion with language model programs. At an intermediate step, we decode the one-step clean latent estimate for a coding agent to inspect and edit pixels, then re-encode and denoise only the modified region. In single-round text-to-image generation, Code as Pixels sets open-source state of the art on six of seven benchmarks, surpassing Qwen-Image and Nano-Banana-Pro overall. Within three refinement rounds, it enables frozen text-to-image models to perform single-turn and drift-free multi-turn editing without fine-tuning, surpassing Nano-Banana-2 and GPT-Image-2. Scaling test-time compute further lifts frozen MiniMax-H3-Image past proprietary Nano-Banana-3. Code as Pixels thus pairs deterministic code for precise control with diffusion for realistic generation and editing.",
+          "published": "2026-12-10T18:59:58Z",
+          "updated": "2026-12-10T18:59:58Z",
+          "authors": [
+            "Hongyang Du",
+            "Yunfei Xie",
+            "Cheng Wan",
+            "Xiaoyan Cong",
+            "Shihang Gui",
+            "Shitian Zhao",
+            "Vitor Guizilini",
+            "Chen Wei",
+            "Junjie Ye",
+            "Yue Wang"
+          ],
+          "categories": [
+            "cs.CV"
+          ],
+          "pdfUrl": "https://arxiv.org/pdf/2612.17346v1"
+        },
+        {
+          "id": "http://arxiv.org/abs/2612.17345v1",
+          "title": "VITRO: Extracting Objects Sealed in Refractive Containers with Gaussian Ray Tracing",
+          "summary": "Museum specimens sealed in jars of preserving fluid or embedded in resin can only be photographed through their containers, where straight-ray methods bake the refraction into the object. Implicit methods trace refracted rays through a closed container but render at less than one frame per second, while fast Gaussian methods handle only one open water surface or thin glass that does not bend light. We present VITRO, a Gaussian ray tracing method that refracts each ray through a closed container and confines a medium to its interior. With the container, medium, and object kept separate, the object renders alone at 394 FPS, over 4,000x faster than implicit methods. In real captures, however, occluders and reflections leave some directions poorly observed, wrapping the extracted object in a semi-transparent haze that the medium hides until the container is removed. We suppress this haze by adapting two priors to refracted rays: a Refracted Visual Hull (RVH) that marks empty space during training, and a Referenced Iterative Dataset Update (Ref-IDU) that repairs object-only renders with a diffusion model guided by the distorted photographs. On seven objects captured in water-filled containers with pseudo ground truth, VITRO halves the Chamfer distance of the best implicit, Gaussian, or coding-agent baseline (1.96 vs. 3.86 mm). On real specimens, including three jars we imaged, adding RVH and Ref-IDU reduces haze magnitude by about two-thirds, particularly in novel views. Project page: https://sytwu.github.io/VITRO/",
+          "published": "2026-12-10T18:59:56Z",
+          "updated": "2026-12-10T18:59:56Z",
+          "authors": [
+            "Li-Zhong Szu-Tu",
+            "Ting-Lin Wu",
+            "Chia-Jui Chang",
+            "He Syu",
+            "Yi-Ruei Liu",
+            "Wei-Lun Chao",
+            "Yu-Lun Liu"
+          ],
+          "categories": [
+            "cs.CV"
+          ],
+          "pdfUrl": "https://arxiv.org/pdf/2612.17345v1"
+        },
+        {
+          "id": "http://arxiv.org/abs/2612.17344v1",
+          "title": "SoPhy: Physically Plausible Video Generation via Self-Distillation",
+          "summary": "Video diffusion models can synthesize visually realistic scenes but often struggle to generate physically plausible motion and interactions. Recent approaches address this limitation by transferring knowledge from separately pretrained video understanding models. We investigate whether useful physical guidance can instead be obtained from the generative model itself. Our approach builds on a simple observation: conditioning a video model on sparse keyframes improves the physical plausibility of the videos generated through interpolation. Motivated by this property, we introduce SoPhy, a method for improving physical plausibility with self-distillation. We first adapt a pretrained video diffusion model to keyframe interpolation and use it as a teacher for a student without the additional keyframe information. By aligning pairwise relations between their intermediate features, we transfer the physical plausibility benefits of interpolation to video generation. We update the teacher through an exponential moving average of the student to benefit from improved physical plausibility. Our experiments demonstrate improved physical plausibility over representation alignment baselines using large pretrained models.",
+          "published": "2026-12-10T18:59:55Z",
+          "updated": "2026-12-10T18:59:55Z",
+          "authors": [
+            "Md Haider Zama",
+            "David Romero",
+            "Salman Khan",
+            "Ivan Laptev",
+            "Fabio Pizzati"
+          ],
+          "categories": [
+            "cs.CV",
+            "cs.LG"
+          ],
+          "pdfUrl": "https://arxiv.org/pdf/2612.17344v1"
+        },
+        {
+          "id": "http://arxiv.org/abs/2612.17263v1",
+          "title": "Learning Acoustic Scene Decomposition",
+          "summary": "We study the problem of decomposing a single audio recording into the latent factors that produced it: the dry audio of each source and the room impulse response (RIR) through which it reaches the listener. Existing methods tackle pieces of this problem in isolation, focusing on RIR estimation, audio source separation, or dereverberation, typically under single-source assumptions. We instead pose it as a single inverse problem and present ASCEND, a diffusion-based framework that recovers all components jointly. Our key idea is that a correct decomposition, when re-rendered through the known acoustic forward model, must reproduce the input mixture. We turn this into an inference-time signal via consistency-guided sampling for both diffusion and flow matching: at every sampling step, we re-render the current estimates, measure the mismatch with the input, and use its gradient to guide sampling. We use a transformer model with attention that operates both within and across audio source streams. On large-scale simulated benchmarks, ASCEND outperforms task-specific baselines on RIR estimation and dry-source extraction, with gains that transfer zero-shot to real-world recordings.",
+          "published": "2026-12-10T18:35:09Z",
+          "updated": "2026-12-10T18:35:09Z",
+          "authors": [
+            "Yiduo Hao",
+            "Zitong Lan",
+            "Mingmin Zhao"
+          ],
+          "categories": [
+            "cs.SD",
+            "cs.AI",
+            "cs.LG"
+          ],
+          "pdfUrl": "https://arxiv.org/pdf/2612.17263v1"
+        },
+        {
+          "id": "http://arxiv.org/abs/2612.17252v1",
+          "title": "Which SDE Does Bridge Matching Learn from Time Series?",
+          "summary": "Bridge-matching methods such as trajectory flow matching train neural stochastic differential equations (SDEs) on irregularly sampled time series without simulating the dynamics. They regress onto the drifts of Gaussian bridges between consecutive observations, whose noise level is a hyperparameter. We show that this hyperparameter determines which SDE is learned. For locally Gaussian dynamics, an ideally trained model reproduces the transition laws between observation times for every noise level, but its drift and diffusion are correct if and only if the bridge noise equals the true volatility. Otherwise, the drift error grows as observations become denser, and generated paths have the wrong law between observations. The training loss cannot select the noise, since it is minimized by vanishing noise. As a remedy, we learn the bridge noise by maximum likelihood from triples of consecutive observations, which requires no estimate of the drift and renders bridge matching consistent for Brownian motion with drift. The learned volatility then also serves as the diffusion of the generated paths. Controlled experiments on synthetic data illustrate these effects, and on real time series, the method is competitive with tuned noise levels and recent generative models.",
+          "published": "2026-12-10T18:30:45Z",
+          "updated": "2026-12-10T18:30:45Z",
+          "authors": [
+            "Onno Pfohl",
+            "Hanna Großmann",
+            "Tim Jahn"
+          ],
+          "categories": [
+            "stat.ML",
+            "cs.LG"
+          ],
+          "pdfUrl": "https://arxiv.org/pdf/2612.17252v1"
+        },
+        {
+          "id": "http://arxiv.org/abs/2612.17224v1",
+          "title": "MatterGen2: Inverse design of inorganic materials with up to 100 atoms",
+          "summary": "Generative models promise to accelerate materials discovery by directly proposing candidates that meet target properties. Yet most existing models struggle to generate stable, symmetric structures with more than 20 atoms, restricting the potential search space. We present MatterGen2, a diffusion model for generating highly symmetric structures with up to 100 atoms that is adaptable to inverse design tasks via iterative fine-tuning. Compared with MatterGen, our model is trained on 3.8 times as many structures and has a more expressive architecture with ten times as many parameters, yet generates structures almost 70 times faster. In contrast to other generative models, MatterGen2 generates structures with more than 20 atoms of which, on average, 20% meet our stability, uniqueness, and novelty criteria. These criteria require symmetry and reduce overcounting of alloys of known structures as novel. We also demonstrate that MatterGen2 explores materials beyond the reach of element substitution by proposing stable structures from more than 8,000 novel structure prototypes. Finally, we show that MatterGen2's performance in unconditional generation transfers to inverse design. When steered towards materials with both a wide band gap and a high dielectric constant, the model generates 260 structures that meet our criteria and satisfy the targets when validated with first-principles calculations. This results in a nine-fold increase over the number of structures we found by screening our training data.",
+          "published": "2026-12-10T18:06:46Z",
+          "updated": "2026-12-10T18:06:46Z",
+          "authors": [
+            "Daniel Zügner",
+            "Andrew Fowler",
+            "Max Großmann",
+            "Daniel de Souza",
+            "Bastiaan S. Veeling",
+            "Cristiana Diaconu",
+            "Arnab Mondal",
+            "Yuhyun Cha",
+            "Rui Jiao",
+            "Yeqi Bai",
+            "Fabian L. Thiemann",
+            "Rafał Karczewski",
+            "Rianne van den Berg",
+            "Luigi Carratino",
+            "Maik Riechert",
+            "Hannes Schulz",
+            "Deniz Gunceler",
+            "Ryota Tomioka",
+            "Roberto Sordillo",
+            "Rosa De Rosa",
+            "Shoko Ueda",
+            "Tian Xie",
+            "Claudio Zeni",
+            "Robert Pinsler"
+          ],
+          "categories": [
+            "cond-mat.mtrl-sci",
+            "cs.AI",
+            "cs.LG"
+          ],
+          "pdfUrl": "https://arxiv.org/pdf/2612.17224v1"
+        },
+        {
+          "id": "http://arxiv.org/abs/2612.17203v1",
+          "title": "Iterative Value-Guided Tilting for Fine-Tuning Discrete Diffusion Models",
+          "summary": "Discrete diffusion models have demonstrated considerable success across generative tasks ranging from natural language to biological sequences. However, fine-tuning these models on fine-grained black-box rewards, such as binding affinity or molecular property scores, remains challenging. We propose a novel algorithm for discrete diffusion models that requires only black-box reward evaluations and iteratively alternates between learning a soft-value function from samples of the current model and updating the generative model using the resulting value estimates. This iterative procedure progressively steers the model toward higher-reward distributions without requiring reward gradients or a pre-collected reward-labeled dataset. We validate our method on DNA sequence design, protein inverse folding, and sentiment-controlled text generation, where it achieves competitive results using only black-box reward evaluations. Using a simple two-dimensional example, we further illustrate the benefit of successive rounds of value estimation and model optimization over a single optimization round.",
+          "published": "2026-12-10T17:55:55Z",
+          "updated": "2026-12-10T17:55:55Z",
+          "authors": [
+            "Jawad Chemaou",
+            "Le-Tuyet-Nhi Pham",
+            "Giovanni Conforti",
+            "Eric Moulines",
+            "Yazid Janati",
+            "Alain Durmus"
+          ],
+          "categories": [
+            "cs.LG"
+          ],
+          "pdfUrl": "https://arxiv.org/pdf/2612.17203v1"
+        },
+        {
+          "id": "http://arxiv.org/abs/2612.17201v1",
+          "title": "RealHDR: AIGC-Synthesized Realistic Degradations and Radical-Aware DiTs for Color Historical Document Restoration",
+          "summary": "Color historical document restoration aims to recover legible content while preserving the original appearance of aged manuscripts. Progress faces two obstacles. On the data side, paired clean and degraded images do not exist, and rule-based synthesis cannot reproduce the diverse color degradations of real documents. On the model side, existing methods fail to exploit the radical-level structure of complex Chinese characters, so their restorations often lack fidelity. To this end, we present RealHDR, a framework that uses AIGC models to synthesize realistic degradations for color historical document restoration. On the data side, AIGC-based Realistic Degradation Synthesis (AIGC-RDS) adds diverse degradations, removes unreliable edits by quality screening, and restores intact-region consistency by damage-preserving color correction, yielding RealDeg-11K with 11,046 training pairs and a 1,000-pair synthetic test set. For the model side, a Radical-Aware Diffusion Transformer (RA-DiT) jointly models degraded-document context, target content, and character structure as in-context visual conditions. Since radical features are character-level and position-agnostic, a Spatially Aligned Radical Encoder (SARE) anchors each IDS-supervised feature to its target-character center, grounding it in the restoration region. We further curate RealHDR-Bench, a real-world benchmark of 340 genuinely damaged crops whose target characters are verified through historical literature. AIGC-RDS reduces FID by 47.7% over rule-based synthesis, and experiments on synthetic and real-world data show that RealHDR sets a new state of the art. Code and dataset resources are available at https://github.com/hehuiguo/RealHDR.",
+          "published": "2026-12-10T17:53:41Z",
+          "updated": "2026-12-10T17:53:41Z",
+          "authors": [
+            "Huiguo He",
+            "Ruixiang Ji",
+            "Jiantao Zhang",
+            "Cheng Da",
+            "Changqian Yu",
+            "Lianwen Jin"
+          ],
+          "categories": [
+            "cs.CV",
+            "cs.AI"
+          ],
+          "pdfUrl": "https://arxiv.org/pdf/2612.17201v1"
+        },
+        {
+          "id": "http://arxiv.org/abs/2612.17162v1",
+          "title": "DONK: Multiplayer World Models with Generative World State",
+          "summary": "Multiplayer world models must synthesize consistent views of a shared environment while preserving the consequences of each player's actions. Existing approaches either leave physical state implicit in visual features or separate its evolution from video generation through an external state model. We present DONK, a multiplayer world model that jointly generates multi-view video and explicit entity states. Shared-state diffusion represents each entity as a token in a shared state row and denoises these tokens together with the video in one network. This formulation couples physical dynamics with visual synthesis, grounds all views in a common world state, and enables state readout and editing throughout a rollout. Shared-state distillation combines flow-map learning with on-policy distribution matching to produce video and state in a single step, and aligns every view with the generated state. On four-player Rocket League, our method achieves state-of-the-art performance, and its one-step model runs in real time while surpassing every compared method in visual quality, control, and cross-view consistency and giving the best one-minute rollouts. Edits of the generated state carry over to all four views, and experiments on Counter-Strike 2 show that the same design transfers to a second multiplayer game.",
+          "published": "2026-12-10T17:31:12Z",
+          "updated": "2026-12-10T17:31:12Z",
+          "authors": [
+            "Guian Fang",
+            "Dongyue Lu",
+            "Shengju Qian",
+            "Xin Wang",
+            "Mike Zheng Shou"
+          ],
+          "categories": [
+            "cs.CV"
+          ],
+          "pdfUrl": "https://arxiv.org/pdf/2612.17162v1"
+        },
+        {
+          "id": "http://arxiv.org/abs/2612.17101v1",
+          "title": "Non-unique interpretations of turbulence measurements using dynamics-guided diffusion",
+          "summary": "Data assimilation (DA) seeks to interpret sparse observations of a turbulent flow to estimate all the spatio-temporal scales of motion. However, not all flow structures are observable from limited measurements, so this inverse problem can be ill-posed and may admit non-unique solutions. To identify these unobservable flow structures, we formulate a novel Navier-Stokes-guided generative diffusion model. The diffusion model samples flow states from a learned prior of the turbulent attractor, conditioned on the available spatio-temporal observations. The conditioning strongly enforces the Navier-Stokes equations to guide the sampling process towards flow states consistent with the observations and the dynamics. We analyse an ensemble of these sampled flow states to identify the unobservable flow structures from coarse-grained measurements of two-dimensional Kolmogorov flow at a moderately high Reynolds number of $Re = 400$. The unobservability of these flow structures is explained by their correlation with regions of strong vorticity-gradient production or slow strain-dominated flow, their lack of influence on the sensors, and their orthogonality to the leading observability and the linear instability modes of the system. We also present the first set of non-unique solutions on the turbulent attractor that are consistent with a single set of available observations. The results demonstrate the potential of learned turbulent priors to design novel measurement strategies informed by flow structure observability, improve reconstruction accuracy and enable uncertainty quantification in high-consequence data assimilation problems.",
+          "published": "2026-12-10T17:00:18Z",
+          "updated": "2026-12-10T17:00:18Z",
+          "authors": [
+            "Andrew Cleary",
+            "Tamer A. Zaki"
+          ],
+          "categories": [
+            "physics.flu-dyn",
+            "cs.LG"
+          ],
+          "pdfUrl": "https://arxiv.org/pdf/2612.17101v1"
+        },
+        {
+          "id": "http://arxiv.org/abs/2612.17065v1",
+          "title": "CurlScore: Non-Conservative Geometry for OOD Detection in Diffusion Models",
+          "summary": "Out-of-distribution (OOD) detection with the pre-trained diffusion model is attractive since it requires neither data labels nor OOD data. However, how to extract a reliable OOD signal from such models remains an open question. Existing methods construct OOD scores from likelihoods, reconstruction errors, or the spectrum of the score Jacobian, reading the learned log-density through its value, gradient, or curvature. However, all of them treat the score as a gradient field, an unenforced property that the diffusion model inherits only where the ID data provides sufficient coverage. Motivated by this intuition, we propose \\texttt{CurlScore}, a training-free OOD score given by the largest singular value of the skew-symmetric part of the score Jacobian and estimated with a matrix-free power iteration. Extensive experiments demonstrate that our method achieves \\emph{state-of-the-art} performance on various OOD benchmarks. Moreover, we provide comprehensive ablation studies and theoretical analyses to elucidate the underlying mechanism of our method.",
+          "published": "2026-12-10T16:41:21Z",
+          "updated": "2026-12-10T16:41:21Z",
+          "authors": [
+            "Chi Zhang",
+            "Wei Wang"
+          ],
+          "categories": [
+            "cs.CV"
+          ],
+          "pdfUrl": "https://arxiv.org/pdf/2612.17065v1"
+        },
+        {
+          "id": "http://arxiv.org/abs/2612.16999v1",
+          "title": "Unlocking 3D in Video DiTs: Camera Adapters with SfM Supervision",
+          "summary": "Video diffusion transformers (DiTs), trained on large-scale video data, have been shown to encode rich 3D spatial priors. We show that this latent understanding can be made explicit for novel view synthesis through two lightweight interventions: (1) parallel camera attention adapters that inject relative camera geometry directly into attention through camera-aware positional encoding. (2) a sparse correspondence loss that uses sparse SIFT correspondences verified by known-camera epipolar geometry to directly supervise adapter query-key projections with an InfoNCE objective. Adding only 2.7% trainable parameters to a frozen 1.3B-parameter video DiT, our method generates a variable number of geometrically consistent novel views (up to 20) at arbitrary camera angles from one or more input images in a single end-to-end pass. On the SeVA benchmark, we outperform all prior methods on two of three evaluation splits, achieving up to 28.1 dB PSNR, while being significantly more parameter-efficient than dedicated NVS models. We further show that generated views are geometrically coherent enough for downstream 3D Gaussian Splatting reconstruction, producing 3D scene representations from a single photograph.",
+          "published": "2026-12-10T16:06:21Z",
+          "updated": "2026-12-10T16:06:21Z",
+          "authors": [
+            "Ahmed Bourouis",
+            "Savas Ozkan",
+            "Alaa Eddine Mazouz",
+            "Andrea Maracani",
+            "Van-Tam Nguyen",
+            "Mete Ozay"
+          ],
+          "categories": [
+            "cs.CV"
+          ],
+          "pdfUrl": "https://arxiv.org/pdf/2612.16999v1"
+        },
+        {
+          "id": "http://arxiv.org/abs/2612.16924v1",
+          "title": "Investigating the Usage of Auxiliary Information for Video Frame Reconstruction with Diffusion Models",
+          "summary": "Monitoring video may lose consecutive frames, while the positions of the observed objects remain available from sources independent of the camera, such as GPS tags or the Automatic Identification System (AIS). This work investigates whether such auxiliary positions can guide the reconstruction of missing frames from the last observed frame alone. Per-frame object positions, represented here by the centres of dataset box annotations, condition the pretrained trajectory-controlled image-to-video model Wan-Move without training. On aerial footage of giraffes (MMLA) and shore-camera footage of vessels (SMD), with settings selected on MMLA and transferred unchanged, the 80 reconstructed frames place moving objects $5.6 \\pm 1.0$ px and $9.0 \\pm 1.8$ px from their true positions, compared with 14.2 px and 10.3 px for FILM interpolation, which also observes the frame after the gap. FILM remains superior in appearance, and in exploratory chained generation beyond 80 frames the advantage in placement is lost.",
+          "published": "2026-12-10T15:23:51Z",
+          "updated": "2026-12-10T15:23:51Z",
+          "authors": [
+            "Stelio Bompai",
+            "Stavros Bouras",
+            "Konstantinos Tserpes"
+          ],
+          "categories": [
+            "cs.CV",
+            "cs.LG"
+          ],
+          "pdfUrl": "https://arxiv.org/pdf/2612.16924v1"
+        },
+        {
+          "id": "http://arxiv.org/abs/2612.16863v1",
+          "title": "Self-Rendered Conditioning: Video Diffusion Models Predict the Depth to Control Their Own Camera",
+          "summary": "Camera-controlled image-to-video generation must follow a target camera trajectory while the objects in the scene keep moving. The most accurate methods render the first frame along the trajectory with depth from an external estimator. This depth is not in the units of the trajectory, so its scale has to be estimated for every clip, and it renders moving objects as if they were static. We show that the estimator is not needed: the adapters that steer the camera of a video diffusion transformer (DiT) already encode the geometry of the scene, so the DiT can predict the depth that controls its own camera. In Video Self-Rendered Conditioning (VideoSRC), a lightweight head reads depth through these adapters, the first frame is rendered along the trajectory with this depth, and the rendered frames return to the same DiT through its inpainting input. Camera control and depth share one representation. Compared to a depth head on the frozen DiT, reading depth through the adapters reduces the rotation error by 11% before they receive any depth supervision, and supervising depth through them reduces the depth error by 41%. The known cameras of the training videos fix the unit of depth, so no scale is estimated at inference, and both the camera's distance and the generated frames are closer to the real clip than with an external estimator. Moving objects are masked out of the rendered frames during training and inference, so that the DiT generates their motion. On four benchmarks, VideoSRC reduces the rotation error compared to SCoPE-14B by more than 65%, attains the best visual quality and a higher consistency with the target cameras than every baseline, and holds a static camera while the objects keep moving.",
+          "published": "2026-12-10T14:50:12Z",
+          "updated": "2026-12-10T14:50:12Z",
+          "authors": [
+            "Ahmed Bourouis",
+            "Savas Ozkan",
+            "Sinan Mutlu",
+            "Yi-Zhe Song",
+            "Mete Ozay"
+          ],
+          "categories": [
+            "cs.CV"
+          ],
+          "pdfUrl": "https://arxiv.org/pdf/2612.16863v1"
+        },
+        {
+          "id": "http://arxiv.org/abs/2612.16859v1",
+          "title": "Learning Instance-Specific Timestep Schedules for Few-Step Diffusion Inverse Problems",
+          "summary": "While diffusion priors have achieved strong performance in imaging inverse problems, timestep scheduling becomes increasingly consequential under a limited reverse step budget. Existing diffusion inverse solvers generally use a schedule shared across images, either predefined or optimized for a specific setting. To assess whether such a shared schedule is sufficient, we optimize the schedule separately for each instance using ground truth reconstruction quality and find that suitable schedules differ across images and initial noise realizations. However, we find that direct regression from reconstruction features produces nearly identical schedules across images, suggesting that the available features and reconstruction objective provide insufficient pressure for instance-dependent scheduling. Motivated by these findings, we introduce LIST, an instance-specific timestep scheduler for existing diffusion inverse solvers. At the first reverse step, LIST employs the initial reconstruction estimate and its measurement-corrected counterpart to predict the complete schedule. Rather than predicting raw timestep values directly, LIST represents the schedule as a mixture of fixed valid templates. This structured parameterization allows the predictor to model how the limited sampling budget is allocated over the entire trajectory. A diversity regularizer on the mixture weights further discourages collapse to a shared schedule. Without modifying the underlying solver or adding diffusion NFEs, LIST can be shared across multiple degradation operators. Experimental results suggest that instance-specific timestep allocation improves reconstruction quality over shared schedules in few-step diffusion inverse problems.",
+          "published": "2026-12-10T14:48:13Z",
+          "updated": "2026-12-10T14:48:13Z",
+          "authors": [
+            "Yujia Wu",
+            "Lingdan Wu",
+            "Sicheng Zhao",
+            "Zhaoqiang Liu"
+          ],
+          "categories": [
+            "cs.LG"
+          ],
+          "pdfUrl": "https://arxiv.org/pdf/2612.16859v1"
+        },
+        {
+          "id": "http://arxiv.org/abs/2612.16851v1",
+          "title": "Planopolis: From a Single Layout to a Realistic 3D Urban World",
+          "summary": "Generating realistic 3D urban scenes from top-down layouts remains challenging, as existing approaches struggle to produce detailed geometry while faithfully preserving the input layout. Moreover, realistic appearance generation benefits from semantic guidance that is not readily available for newly generated geometry. We introduce Planopolis, a framework that generates detailed semantic urban meshes directly from semantic and height maps. Building upon a pretrained 3D generative model, we propose Cascaded Semantic Conditioning, which progressively integrates semantic conditioning and decoding across generation stages. Height-aware semantic distribution lifting guides sparse structure generation, while predicted voxel semantics guide shape generation and subsequent face semantic decoding. The resulting semantic meshes provide spatially aligned depth and semantic conditions for video diffusion, enabling realistic appearance generation along camera trajectories with flexible text-driven control. Extensive experiments across diverse urban layouts demonstrate that Planopolis achieves state-of-the-art layout adherence and structural coherence while producing realistic and semantically faithful urban appearances.",
+          "published": "2026-12-10T14:42:09Z",
+          "updated": "2026-12-10T14:42:09Z",
+          "authors": [
+            "Sangoh Kim",
+            "Jinhyeok Choi",
+            "Soojong Jeon",
+            "Youngjin Shin",
+            "Yoonchan Kim",
+            "Namwoo Kim",
+            "Donghyun Yoon",
+            "Yoonjin Yoon",
+            "Seungryong Kim"
+          ],
+          "categories": [
+            "cs.CV"
+          ],
+          "pdfUrl": "https://arxiv.org/pdf/2612.16851v1"
+        },
+        {
+          "id": "http://arxiv.org/abs/2612.16803v1",
+          "title": "VIGIL: Variance-Informed Latent Guidance for Private Time Series Generation",
+          "summary": "Hosting time series diffusion models on third-party servers offers ubiquitous client access. But sharing raw time series with servers raises privacy concerns. Prior art enables clients to work around by sharing latent embeddings instead. But such methods are inapplicable to conditional tasks such as imputation and forecasting, since the constraints are specified in the client's data space, which is inaccessible to the server. We propose VIGIL, a novel framework that enables privacy-preserving time-series diffusion by conditioning entirely in the latent space, with no observable time-series values leaving the client's premises. VIGIL has three phases: (1) latent anchor optimisation finds a plausible latent reference consistent with the observed data; (2) the anchor confidence map identifies the anchor positions corresponding to observed and missing positions in the data space; and (3) latent-guided sampling uses the anchor and the confidence map to steer generation towards the constraints induced by the observed values. Results on five datasets spanning window lengths from 64 to 168 time steps demonstrate that VIGIL matches the performance of approaches that directly operate on raw data. Despite guiding in the latent space, VIGIL even improves on its data-space counterpart's similarity scores by 1.3% on average across 20 evaluation settings. Code available at https://github.com/ioantreas/VIGIL.",
+          "published": "2026-12-10T14:04:06Z",
+          "updated": "2026-12-10T14:04:06Z",
+          "authors": [
+            "Antreas Ioannou",
+            "Aditya Shankar",
+            "Roberto Gheda",
+            "Lydia Chen"
+          ],
+          "categories": [
+            "cs.LG",
+            "cs.CR",
+            "cs.DC"
+          ],
+          "pdfUrl": "https://arxiv.org/pdf/2612.16803v1"
+        },
+        {
+          "id": "http://arxiv.org/abs/2612.16747v1",
+          "title": "Adaptive Digital Twins of Social Media Users: A Reflective LLM Framework for Long-Horizon Behavior Modeling",
+          "summary": "Reliable social simulation depends on high-fidelity individual behavior models, yet existing approaches represent users with static profiles that cannot capture the temporal evolution of preferences, emotions, and expression styles. This mismatch between static representations and dynamic reality undermines the credibility of downstream aggregate simulations such as opinion diffusion and information cascades. We propose a reflective digital twin framework that treats the user profile as an editable natural-language structure and updates it through a reflective optimization loop driven by large language models (LLMs). At each prediction step, the framework compares predicted behavior with observed behavior, analyzes discrepancies, and generates targeted profile edits, enabling continuous data-driven evolution of the digital twin. We construct SocialTwin, a six-month longitudinal corpus from 256 real social media users containing 520,807 collected posts, and evaluate the framework on 25,600 chronologically selected repost records. Experiments show that the proposed framework outperforms four representative external baselines on all nine metrics and achieves statistically significant improvements over all four mechanism ablations: all 36 paired comparisons yield positive effect sizes, with 30/36 Bonferroni significant and 36/36 BH FDR significant under Wilcoxon signed-rank tests. The framework generalizes across seven LLMs from three model families (7B--300B) with consistent performance ordering in 21/21 model-metric combinations. Human evaluation validates LLM metric reliability (Pearson $r = 0.623$--$0.787$, $p < 0.001$). These results demonstrate that adaptive digital twins provide more reliable individual building blocks for computational social systems.",
+          "published": "2026-12-10T13:22:59Z",
+          "updated": "2026-12-10T13:22:59Z",
+          "authors": [
+            "Wenyao Sun",
+            "Kai Qiao",
+            "Zhengyan Wang",
+            "Yongmao Zhang",
+            "Dekui Ma",
+            "Jian Chen",
+            "Bin Yan"
+          ],
+          "categories": [
+            "cs.AI"
+          ],
+          "pdfUrl": "https://arxiv.org/pdf/2612.16747v1"
+        },
+        {
+          "id": "http://arxiv.org/abs/2612.16686v1",
+          "title": "DirectCrowd: Direct Clean-Target Prediction with Conditional Diffusion for Crowd Density Forecasting",
+          "summary": "Anticipating crowd dynamics from historical density maps is challenging due to imperfect observations and uncertain future evolution. Existing deterministic forecasting methods often suffer from over-smoothed density maps with attenuated local density peaks. To overcome this limitation, we propose DirectCrowd, a conditional diffusion framework that reformulates crowd density forecasting as a generative prediction problem, producing future density maps with sharper spatial details and faithful crowd counts. Specifically, we develop DirectDiT, a patch-level conditional diffusion transformer that performs denoising directly in the original high-dimensional density space while predicting clean density maps instead of intermediate noise-related targets. To provide reliable conditions for diffusion, we develop an Adaptive Spatio-Temporal Transformer to jointly model spatial structures and temporal dynamics from visible tokens, followed by a Condition Construction Layer that transforms the resulting sparse representations into dense conditioning signals. Furthermore, we introduce a patch-wise count-aware loss that explicitly enforces local count consistency during diffusion training, complementing the velocity-space training objective for count-faithful density prediction. Extensive experiments on seven large-scale datasets demonstrate that DirectCrowd consistently achieves state-of-the-art performance, reducing the average Jensen-Shannon divergence by approximately 21% compared with the strongest prior method.",
+          "published": "2026-12-10T12:53:29Z",
+          "updated": "2026-12-10T12:53:29Z",
+          "authors": [
+            "Miaogen Ling",
+            "Yuchen Ni",
+            "Yubao Sun"
+          ],
+          "categories": [
+            "cs.CV"
+          ],
+          "pdfUrl": "https://arxiv.org/pdf/2612.16686v1"
+        }
+      ]
+    },
+    {
+      "id": "test-time-adaptation",
+      "name": "测试时领域自适应",
+      "papers": [
+        {
+          "id": "http://arxiv.org/abs/2612.17154v1",
+          "title": "IsoCal-TTA: Label-Free Online Calibration for Test-Time Adaptation (Student Abstract)",
+          "summary": "Test-time adaptation (TTA) can recover accuracy under distribution shift, but entropy minimization can alter the confidence-correctness relationship, making fixed post-hoc calibration ineffective under confidence drift. We propose IsoCal-TTA, a strictly causal, label-free calibration method that uses an instance-level correctness proxy from prediction consistency under style- and content-perturbed feature variants to supervise an isotonic mapping refit after each batch using preceding unlabeled samples. On CIFAR-10-C (ResNet-18, 15 corruptions, 5 severities, 3 seeds), IsoCal-TTA reduces TENT's ECE from 7.26-14.12% to 2.72-4.73% (61.8-66.5% relative reduction) while changing accuracy by at most 0.05 percentage points. It also reduces ECE by 1.10-4.60 points over labeled temperature scaling and 4.17-10.19 points over EATA and SAR. The correctness proxy achieves mean AU-ROC 0.820 for distinguishing correct from incorrect predictions across 75 corruption-severity conditions. On a dynamic non-stationary stream without model resets, IsoCal-TTA reduces ECE by 64.8% (19.65% to 6.92%) relative to TENT. An ablation shows that isotonic calibration further reduces ECE by 1.90-2.51 points beyond the instance-level signal, demonstrating separate contributions from signal quality and population-level calibration.",
+          "published": "2026-12-10T17:27:54Z",
+          "updated": "2026-12-10T17:27:54Z",
+          "authors": [
+            "Vineet Yadav",
+            "Nisarg Trivedi",
+            "Vishnu Prasad",
+            "Sudipta Roy"
+          ],
+          "categories": [
+            "cs.AI"
+          ],
+          "pdfUrl": "https://arxiv.org/pdf/2612.17154v1"
+        },
+        {
+          "id": "http://arxiv.org/abs/2612.17072v1",
+          "title": "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
+          "summary": "Robot developers accumulate valuable experience when implementing and debugging tasks. To transfer this experience to a new embodiment, camera, or scene, learning-based approaches typically require new data and retraining of model weights. Instead, we investigate whether coding agents can distill this experience into explicit task skills, which another agent can adapt to a different robot without new data or retraining. To validate this possibility, we introduce OpenSauce, a framework and sharing platform that separates platform-agnostic task skills from platform-bound environment MCPs (interfaces that tell the agent how to operate each platform). We evaluate OpenSauce on sim-to-sim, sim-to-real, and real-to-real transfer across eight simulation platforms and two real robot embodiments. Relative to developing from scratch, skills reduce adaptation time by 33.5-46.5% and token use by 29.8-47.7%, and raise mean test success from 41.1% to 93.3% in sim-to-sim, from 30.0% to 89.4% in sim-to-real, and from 30.0% to 94.4% in real-to-real transfer. Compared with representative vision-language-action and world action models, OpenSauce transfers better across platforms (100% vs. at most 61.3% mean success) and generalizes better under scene perturbations (83.3% vs. at most 70.7%), without demonstrations or GPU training and at over 100x lower adaptation cost ($0.88 vs. $192). Moreover, a low-cost open-weight model can adapt a distilled skill at 73.9% lower cost while largely maintaining test success. We also observe that choices familiar from model training, such as when to stop, joint learning across tasks, and example order, affect cost and transfer in distillation. These results suggest that explicit skills are a promising complement to model weights. We release OpenSauce as an open-source robot skill platform and encourage the community to explore this shift from weights to skills.",
+          "published": "2026-12-10T16:48:52Z",
+          "updated": "2026-12-10T16:48:52Z",
+          "authors": [
+            "Peiyan Li",
+            "Tianyi Xia",
+            "Yunfan Lou",
+            "Yutao Wang",
+            "Xiyu Zhu",
+            "Tianle Jin",
+            "Chengdong Xu",
+            "Zihan Wang",
+            "Zeding Li",
+            "Junjian Chi",
+            "Qisen Ma",
+            "Wenke Xia",
+            "Zhi Wang",
+            "Wen Ye",
+            "Yixiang Chen",
+            "Jiabing Yang",
+            "Yuan Xu",
+            "Yuze Zhu",
+            "Yide Guan",
+            "Wenxuan Song",
+            "Qiwei Li",
+            "Jun Guo",
+            "Pinxin Liu",
+            "Yingdong Hu",
+            "Dong An",
+            "Keji He",
+            "Chenyang Si",
+            "Shiyu Huang",
+            "Zhibo Pang",
+            "Sizhe An",
+            "Xiao Ma",
+            "Hanwu Liu",
+            "Yan Huang",
+            "Liang Wang",
+            "Tao Kong",
+            "Baoqiu Cui",
+            "Tieniu Tan"
+          ],
+          "categories": [
+            "cs.RO"
+          ],
+          "pdfUrl": "https://arxiv.org/pdf/2612.17072v1"
+        },
+        {
+          "id": "http://arxiv.org/abs/2612.17004v1",
+          "title": "RSIGames-Play: A Receipt-Grounded Framework for Cross-Episode Game Learning, Execution Contracts, and Reproducibility Boundaries",
+          "summary": "A language-model agent that plays a real-time game can make two kinds of mistakes. It can choose a bad action, or it can believe that an action happened when the game actually did something else. Cross-episode learning makes the second kind worse, because a rule distilled from misattributed outcomes carries the error into every later episode. We present RSIGames-Play, an open-source framework that connects games through two-function adapters, grounds every action claim in a receipt from the game, and learns rules across episodes only from receipt-backed, paired evidence. Its receipt-grounded execution (RGE) contract stamps each snapshot with a session, a revision, and an expiry, re-checks each intent at the execution boundary, persists it before dispatch, releases it only on a matching terminal receipt, and keeps ambiguous outcomes as unknown. A learning interface accepts a proposal only if it cites completed receipts and pre-declares a two-arm comparison, and it returns supported, refuted, or unknown. We examine the evidence at a pinned commit. In the real-time boss game CAIRNFALL, a learner starting from empty knowledge wrote a 17-rule controller that won 28 of 30 sealed-seed games (Wilson 95% interval [0.79, 0.98]), and all three SHA-256 commitments match. An archive of 62 episodes (1,050 native steps) replays exactly. A receipt-derived rule predicts lava deaths on 53 unseen seeds with no false positives, but its first paired test in play stays at ceiling, because the adapter already gives the agent the same information. After the pinned commit, GPT-6.2 Sol played 15.16 hours of GTA VI story mode through the same contract without human intervention, reported here as an unranked showcase. We grade every claim by reproducibility level, from artifact hashes through native replay to live re-execution.",
+          "published": "2026-12-10T16:08:29Z",
+          "updated": "2026-12-10T16:08:29Z",
+          "authors": [
+            "Lin Wang",
+            "YiJun Jiang",
+            "JunYe Chen",
+            "Yan Mo",
+            "YeYu Su",
+            "Shuaiqi Cheng",
+            "Zhidian Yuan",
+            "ChiHeng Xu"
+          ],
+          "categories": [
+            "cs.AI",
+            "cs.LG"
+          ],
+          "pdfUrl": "https://arxiv.org/pdf/2612.17004v1"
+        }
+      ]
+    },
+    {
+      "id": "automated-essay-scoring",
+      "name": "作文评分",
+      "papers": [
+        {
+          "id": "http://arxiv.org/abs/2612.17029v1",
+          "title": "LLM-Human Agreement in AES: A Meta-Analysis of Studies Using TOEFL11",
+          "summary": "Reported agreement between large language model (LLM) scores and human ratings in automated essay scoring (AES) varies substantially across studies, which differ in educational contexts, writing tasks, datasets, scoring rubrics, prompting strategies, model types, and agreement metrics, etc. To improve comparability, this meta-analysis focused on studies using the TOEFL11 corpus and reporting quadratic weighted kappa (QWK). A systematic search of published and unpublished studies from January 2022 to August 2026 identified 12 eligible studies contributing 91 QWK estimates, of which 89 were retained after excluding two outliers. A three-level meta-analysis yielded a pooled QWK of .572, with substantial heterogeneity both between and within studies. Moderator analyses indicated that fine-tuning, adaptation procedures, and newer-generation models were significantly associated with higher agreement, whereas chain-of-thought prompting was associated with lower agreement. Implications for automated essay scoring, limitations, and future research directions are discussed.",
+          "published": "2026-12-10T16:18:07Z",
+          "updated": "2026-12-10T16:18:07Z",
+          "authors": [
+            "Hongli Li",
+            "Che-Han Chen",
+            "Chiho Young-Johnson",
+            "Soyoung Lim",
+            "Yali Feng",
+            "Kevin Fan"
+          ],
+          "categories": [
+            "cs.CL",
+            "cs.AI"
+          ],
+          "pdfUrl": "https://arxiv.org/pdf/2612.17029v1"
+        }
+      ]
+    },
+    {
+      "id": "knowledge-tracing",
+      "name": "知识追踪",
+      "papers": [
+        {
+          "id": "http://arxiv.org/abs/2612.17303v1",
+          "title": "Random Splits Overstate Knowledge Tracing",
+          "summary": "Knowledge tracing (KT) models predict whether a learner will answer the next question correctly. Public KT benchmarks, including the widely used pyKT protocol, assign whole learners at random to training and test sets, so a model is trained on other learners' interactions that happen later in calendar time than the interactions it is tested on. A deployed model never has that information. We introduce KT-Timeline, a paired protocol that measures what this does to reported accuracy. On five public benchmarks we fix a cut-off time and score every model twice on exactly the same test interactions after the cut-off: once trained under the standard random learner split and once trained only on interactions before the cut-off. An amount-matched control separates the loss of training data from the shift in time, and a negative control repeats the comparison on interactions before the cut-off. Across four sequence models and a tree-based population-statistics probe, the standard split gives AUC that is 0.5 to 7.2 points higher on these future interactions, on every benchmark more than the margin between the two best sequence models. The gap comes from training on the future rather than from having less data in 17 of 25 model-benchmark pairs, is much smaller on interactions before the cut-off, and reaches 11.9 points on ASSISTments 2017 items never seen before the cut-off. Holding out the test learners' schools lowers AUC as well. The protocol also reorders models: on NeurIPS tasks 3-4 a feature-based logistic model moves from below to above every deep sequence model (Kendall tau = 0.50 over eight models). We argue that KT benchmarks should report a global-timeline evaluation alongside the random learner split, and we release code that regenerates every split from public data.",
+          "published": "2026-12-10T18:53:47Z",
+          "updated": "2026-12-10T18:53:47Z",
+          "authors": [
+            "Haiwei Yu"
+          ],
+          "categories": [
+            "cs.LG",
+            "cs.CY"
+          ],
+          "pdfUrl": "https://arxiv.org/pdf/2612.17303v1"
+        },
+        {
+          "id": "http://arxiv.org/abs/2612.17246v1",
+          "title": "Understanding and Harnessing Latent Knowledge in Large Foundation Models",
+          "summary": "Large foundation models (LFMs) acquire knowledge that they do not always express or use reliably. For example, rephrasing a question can disrupt factual recall, while a model can answer a visual question correctly without using the image. To study this gap, we define latent knowledge as learned information and regularities whose expression or use is limited under specified task and access conditions. We trace its formation and organization, relate it to parametric and implicit knowledge and to dark knowledge in distillation, and compare studies by content, internal carrier, method, and supporting evidence. Behavioral comparisons reveal when answers change, but attributing a change to knowledge access requires accounting for the evidence each condition provides. Probes can recover information absent from an answer, while targeted interventions on components and computational paths test whether the model uses it to reach a decision. When performance improves, we must also ask where the information comes from. A prompt may cue prior knowledge, a supervised readout may learn part of the task, and a donor model may supply an item-specific clue. We therefore assess reuse by asking how recipients perform on new inputs, whether they still need the donor at inference, and which original capabilities they retain. We also review how studies measure accessibility and stability, use internal signals to assess answer reliability and model capabilities, and weigh gains against computational costs. Open questions include how to validate perceptual and action knowledge that is hard to verbalize, distinguish elicitation from new learning, and trace changes across architectures and updates. For scientific discovery, world models, and agents, the question is whether inferred regularities withstand independent tests, guide prediction and action in new settings, and can be revised in light of counterexamples.",
+          "published": "2026-12-10T18:25:25Z",
+          "updated": "2026-12-10T18:25:25Z",
+          "authors": [
+            "Fei Shen",
+            "Linrui Xu",
+            "Chuancheng Shi",
+            "Chenhang Cui",
+            "Yixin Xiang",
+            "Yue Feng",
+            "Shuyi Miao",
+            "Jian Yu",
+            "Xiaohao Liu",
+            "Jinhe Bi",
+            "Pengyang Shao",
+            "Yanpeng Sun",
+            "Xiaobo Xia",
+            "Tat-Seng Chua"
+          ],
+          "categories": [
+            "cs.CV"
+          ],
+          "pdfUrl": "https://arxiv.org/pdf/2612.17246v1"
+        },
+        {
+          "id": "http://arxiv.org/abs/2612.17241v1",
+          "title": "FM-Pochi-32B: Beyond Open Weights With A Fully Open IMO-Medalist LLM to Study Emergent Math Reasoning",
+          "summary": "We present FM-Pochi-32B, a fully open 32B-parameter model built on Olmo-3.1-32B-Think and, to our knowledge, the first fully open language model (releasing not only weights but also training data, code, and intermediate checkpoints) to achieve the equivalent of an IMO medal under expert human assessment. Our model exists first and foremost as a research artifact: It enables the community, for the first time in detail, to assess how mathematical competence emerges in a language model. The competition results serve primarily to show that it clears a meaningful bar of mathematical performance: In a complete six-problem evaluation the system scored 21 / 42 points on the IMO26 problems, receiving full credit on Problems 1, 4, and 5, exceeding the Bronze threshold of 16 / 42. Higher-budget reruns reproduced full-credit solutions on Problems 1, 4, and 5 The same human expert verified our 28 / 42 result on IMO 2025, equivalent to a Silver medal. Our approach combines supervised fine-tuning, multi-agent on-policy full-vocabulary distillation, and a proof-search procedure that generates, verifies, refines, and selects candidate solutions. We completed training and publicly released the evaluated weights before the IMO 2026 examination began, establishing a verifiable cutoff that rules out training on the subsequently released competition problems and solutions. We release model weights, intermediate checkpoints, training data and code, selected proofs, complete reasoning traces, grading records, and a containerized inference harness. By fixing the weights before IMO26, opening every stage of the pipeline, and having an expert human grader verify our results, we set a standard for transparent and reproducible development and evaluation of AI mathematical reasoning.",
+          "published": "2026-12-10T18:21:41Z",
+          "updated": "2026-12-10T18:21:41Z",
+          "authors": [
+            "Yi-Chia Chen",
+            "Kha Vu Chan",
+            "Manh Nguyen",
+            "Geremie Yeo",
+            "Jacob Morrison",
+            "Anna Genevaux",
+            "Philip Vonderlind",
+            "Sam Bealing",
+            "Adam Vawda",
+            "Michal Stefanik",
+            "Pontus Stenetorp",
+            "Simon Frieder"
+          ],
+          "categories": [
+            "cs.AI"
+          ],
+          "pdfUrl": "https://arxiv.org/pdf/2612.17241v1"
+        },
+        {
+          "id": "http://arxiv.org/abs/2612.17188v1",
+          "title": "Calibrated on Average, Biased for the Class: Peer-Informed Recalibration of Knowledge-Tracing Forecasts",
+          "summary": "Knowledge-tracing models are called calibrated when their forecasts match outcomes over all responses pooled. We show that this hides errors that classmates share. For six model families on two platforms, forecasts that are calibrated in the pool are too high for some classes and too low for others: for a class working on one assignment in ASSISTments 2012-13, the forecast and the observed percent correct differ by 8.0-12.5 points where chance explains 6.5-7.2. We introduce peer-informed recalibration (PIR), a layer with seven coefficients on top of a frozen model. It corrects each forecast with the running forecast errors of the student, of the classmates, and of all students who met the same content. With the method and 97 directional predictions fixed in advance, PIR lowered the Brier score of every model on 2,803 untouched students and removed 63-91% of the error covariance among classmates; all predictions held, and the gap per class and assignment fell to 6.7-7.5 points. Giving a class the evidence of another class of the same teacher erased the class gain, a flexible learner did not beat the seven coefficients, and models retrained with the peer statistics as inputs gained less than the layer. In a replication on Eedi, all 76 predictions fixed in advance held. Calibration should be reported for classes as well as for pooled responses, and it can be repaired after training at almost no cost.",
+          "published": "2026-12-10T17:46:25Z",
+          "updated": "2026-12-10T17:46:25Z",
+          "authors": [
+            "Diaoxuan",
+            "He",
+            "Enqi Dai",
+            "Zeyu Lei"
+          ],
+          "categories": [
+            "cs.LG"
+          ],
+          "pdfUrl": "https://arxiv.org/pdf/2612.17188v1"
+        },
+        {
+          "id": "http://arxiv.org/abs/2612.17039v1",
+          "title": "A Ray-Tracing GPU Simulator Calibrated Through LLM Agents",
+          "summary": "Real-time ray tracing has turned the GPU's ray-tracing (RT) hardware into an active topic of architecture research. Vulkan-Sim, the public cycle-level simulator of Vulkan ray tracing, made much of this research possible. Since 2023, at least six papers at major architecture conferences have built on it. However, its RT unit models hardware that NVIDIA does not document. Thus, its users cannot tell how closely each mechanism follows a real GPU. Its standard workloads also come from LumiBench, a fixed set of static scenes simplified to run on Vulkan-Sim. We present ArcoSim, a ray-tracing GPU simulator built on Vulkan-Sim and calibrated against a real GPU. With our path tracer for glTF, ArcoSim simulates multi-frame animated graphics applications. Its functional model follows the Vulkan specification, so it traces as many rays as the GPU, to within 0.3% on average. For the timing model, we target an NVIDIA RTX 3070 Ti Laptop GPU as a case study, measure its RT pipeline with microbenchmarks and model the mechanisms they reveal. The measurements suggest that the RT core takes individual rays from many warps and that pairs of streaming multiprocessors (SMs) share a resource that limits traversal. We calibrate ArcoSim in a loop in which large language model (LLM) agents propose model changes and diagnose errors. We test each change on private workloads withheld from them. To our knowledge, ArcoSim's RT unit is the first built from measurements of a commercial RT core and validated against it. Our evaluation shows that on LumiBench at 128x128, Vulkan-Sim with this GPU's public specifications has an average frame-cycle error of 270%, compared to 16.5% for ArcoSim. ArcoSim is 7.8x faster, which makes larger frames practical. At 256x256, its average error is 7.2% on 57 public glTF scenes from LumiBench, 3D model collections and games, and 4.4% on an animated scene of 30 frames.",
+          "published": "2026-12-10T16:22:19Z",
+          "updated": "2026-12-10T16:22:19Z",
+          "authors": [
+            "Raul Taranco",
+            "Antonio González"
+          ],
+          "categories": [
+            "cs.AR"
+          ],
+          "pdfUrl": "https://arxiv.org/pdf/2612.17039v1"
+        }
+      ]
+    },
+    {
+      "id": "prompt-learning",
+      "name": "提示学习",
+      "papers": [
+        {
+          "id": "http://arxiv.org/abs/2612.17346v1",
+          "title": "Code as Pixels: Language Model Programs for Better Image Diffusion",
+          "summary": "Traditional computer graphics separates building a scene's layout and geometry from rendering it into pixels. By contrast, diffusion and flow-matching models dominate image generation and editing, yet struggle with text, layout, and structure. Natural language prompts cannot specify exact glyphs, counts, or spatial coordinates. Prior work steers generation in latent space via inversion, velocity editing, or attention manipulation, yet entangled latent representations remain hard to control. We argue that precise control belongs instead in explicit pixel space, and introduce Code as Pixels, a training-free framework that guides image diffusion with language model programs. At an intermediate step, we decode the one-step clean latent estimate for a coding agent to inspect and edit pixels, then re-encode and denoise only the modified region. In single-round text-to-image generation, Code as Pixels sets open-source state of the art on six of seven benchmarks, surpassing Qwen-Image and Nano-Banana-Pro overall. Within three refinement rounds, it enables frozen text-to-image models to perform single-turn and drift-free multi-turn editing without fine-tuning, surpassing Nano-Banana-2 and GPT-Image-2. Scaling test-time compute further lifts frozen MiniMax-H3-Image past proprietary Nano-Banana-3. Code as Pixels thus pairs deterministic code for precise control with diffusion for realistic generation and editing.",
+          "published": "2026-12-10T18:59:58Z",
+          "updated": "2026-12-10T18:59:58Z",
+          "authors": [
+            "Hongyang Du",
+            "Yunfei Xie",
+            "Cheng Wan",
+            "Xiaoyan Cong",
+            "Shihang Gui",
+            "Shitian Zhao",
+            "Vitor Guizilini",
+            "Chen Wei",
+            "Junjie Ye",
+            "Yue Wang"
+          ],
+          "categories": [
+            "cs.CV"
+          ],
+          "pdfUrl": "https://arxiv.org/pdf/2612.17346v1"
+        },
+        {
+          "id": "http://arxiv.org/abs/2612.17246v1",
+          "title": "Understanding and Harnessing Latent Knowledge in Large Foundation Models",
+          "summary": "Large foundation models (LFMs) acquire knowledge that they do not always express or use reliably. For example, rephrasing a question can disrupt factual recall, while a model can answer a visual question correctly without using the image. To study this gap, we define latent knowledge as learned information and regularities whose expression or use is limited under specified task and access conditions. We trace its formation and organization, relate it to parametric and implicit knowledge and to dark knowledge in distillation, and compare studies by content, internal carrier, method, and supporting evidence. Behavioral comparisons reveal when answers change, but attributing a change to knowledge access requires accounting for the evidence each condition provides. Probes can recover information absent from an answer, while targeted interventions on components and computational paths test whether the model uses it to reach a decision. When performance improves, we must also ask where the information comes from. A prompt may cue prior knowledge, a supervised readout may learn part of the task, and a donor model may supply an item-specific clue. We therefore assess reuse by asking how recipients perform on new inputs, whether they still need the donor at inference, and which original capabilities they retain. We also review how studies measure accessibility and stability, use internal signals to assess answer reliability and model capabilities, and weigh gains against computational costs. Open questions include how to validate perceptual and action knowledge that is hard to verbalize, distinguish elicitation from new learning, and trace changes across architectures and updates. For scientific discovery, world models, and agents, the question is whether inferred regularities withstand independent tests, guide prediction and action in new settings, and can be revised in light of counterexamples.",
+          "published": "2026-12-10T18:25:25Z",
+          "updated": "2026-12-10T18:25:25Z",
+          "authors": [
+            "Fei Shen",
+            "Linrui Xu",
+            "Chuancheng Shi",
+            "Chenhang Cui",
+            "Yixin Xiang",
+            "Yue Feng",
+            "Shuyi Miao",
+            "Jian Yu",
+            "Xiaohao Liu",
+            "Jinhe Bi",
+            "Pengyang Shao",
+            "Yanpeng Sun",
+            "Xiaobo Xia",
+            "Tat-Seng Chua"
+          ],
+          "categories": [
+            "cs.CV"
+          ],
+          "pdfUrl": "https://arxiv.org/pdf/2612.17246v1"
+        },
+        {
+          "id": "http://arxiv.org/abs/2612.17229v1",
+          "title": "A Judge Is All You Need: Adding Control to Editing Models without Paired Data",
+          "summary": "Modern image-editing models produce high-quality results from source images and text prompts, but text alone provides limited control over properties like lighting or pose. Adding such controls typically means training on paired source and edited images, which may not exist or may require expensive, task-specific pipelines. We propose a general framework for adding new control modalities to pre-trained image editing models without paired data. Our key insight is to replace supervision from ground-truth edits with two complementary objectives: a judge that measures whether a generated edit satisfies the target condition, and a distribution-matching regularizer that preserves the pre-trained model's realism. We build our judges on off-the-shelf models (e.g., a pose estimator) and use their predictions to provide differentiable feedback for fine-tuning the editing model. We demonstrate this framework across four distinct control modalities: mask-localized editing, lighting, human pose, and camera viewpoint. On in-the-wild images, our method outperforms task-specific models trained with paired data; applied zero-shot, it performs on par on specialized datasets. A user study confirms that our edits are on par with or preferred over those of task-specific and general-purpose editing baselines.",
+          "published": "2026-12-10T18:13:03Z",
+          "updated": "2026-12-10T18:13:03Z",
+          "authors": [
+            "Chen Liu",
+            "Michael Fischer",
+            "Iliyan Georgiev",
+            "Anna Frühstück",
+            "Tobias Ritschel",
+            "Sam Sartor"
+          ],
+          "categories": [
+            "cs.CV",
+            "cs.GR"
+          ],
+          "pdfUrl": "https://arxiv.org/pdf/2612.17229v1"
+        },
+        {
+          "id": "http://arxiv.org/abs/2612.17050v1",
+          "title": "Quality-Aware Multiscale Solar Filament Instance Segmentation: Candidate Selection, Selective Refinement, and Panoptic-Quality Analysis",
+          "summary": "Reliable solar filament delineation in 2048$\\times$2048 Global Oscillation Network Group (GONG) H$α$ observations requires both accurate boundaries and one-to-one filament identity. A quality-aware pipeline is examined that combines complementary whole-disk and native-window YOLO11m-seg detectors, non-overlapping candidate arbitration, an engineered 69-feature quality ensemble, and selective prompt-guided mask refinement. A preserved 1,093-instance competition submission received an author-confirmed rounded public Panoptic Quality (PQ) of 0.39. Separately, fixed-checkpoint comparisons on 51 historically reused labeled observations spanning 46 acquisition days yield local PQ 0.45888 (SQ 0.67991, RQ 0.67492). Removing learned selection decreases local PQ by 0.00990, and removing mask refinement decreases it by 0.01199; these changes are system-policy contrasts, not independent-test generalization estimates. A formal identity for PQ gives an exact marginal criterion for accepting an additional instance, explaining the cost of spurious and duplicate predictions without assuming calibrated detector scores. Three-seed quality-estimator refits identify cross-detector support and H$α$ appearance as useful representations, whereas tiny filaments remain difficult (recall 0.568 below 1,000 pixels). A transparent accounting of unsuccessful candidate-recovery alternatives and evaluation limits delineates the strengths and boundaries of the method.",
+          "published": "2026-12-10T16:31:45Z",
+          "updated": "2026-12-10T16:31:45Z",
+          "authors": [
+            "Prithivraj Selvakumar",
+            "Lighittha PR"
+          ],
+          "categories": [
+            "cs.CV"
+          ],
+          "pdfUrl": "https://arxiv.org/pdf/2612.17050v1"
+        },
+        {
+          "id": "http://arxiv.org/abs/2612.16771v1",
+          "title": "Ensembles of Vision-Language Models for Information Extraction from Historical Archival Records",
+          "summary": "Archives hold large series of digitized but undescribed forms, and generative vision--language models can now extract fields from them by prompt alone. Such a model does not indicate which of its extractions to trust, and annotations to train or check it are scarce. We therefore combine five heterogeneous vision--language models into an ensemble whose agreement both chooses the extracted value and estimates its reliability. We evaluate the ensemble with zero-shot and with fine-tuned ensemble members and add a trainable selector that chooses among the ensemble members' candidates. On the cover cards (CM/1 Cover) and application questionnaires (CM/1 Application) of the archival CM/1 collection, we compare the zero-shot setting with one in which a few hundred documents are annotated, an amount an archive can realistically provide. Without annotations, the majority vote is more accurate than the best ensemble member on the cover cards, and the number of agreeing ensemble members orders the extractions by reliability on both document types. With these annotations, the selector improves both the value and its reliability estimate, above all on the harder questionnaires, and gains further from candidates obtained by beam search. Fine-tuning all five ensemble members on the same documents and keeping the majority vote is nevertheless the most beneficial use of such a budget on both document types, and it keeps agreement as an estimate of reliability.",
+          "published": "2026-12-10T13:43:10Z",
+          "updated": "2026-12-10T13:43:10Z",
+          "authors": [
+            "Arthur Matei",
+            "Gernot A. Fink"
+          ],
+          "categories": [
+            "cs.CV"
+          ],
+          "pdfUrl": "https://arxiv.org/pdf/2612.16771v1"
+        }
+      ]
+    },
+    {
+      "id": "industrial-anomaly-detection",
+      "name": "工业异常检测",
+      "papers": [
+        {
+          "id": "http://arxiv.org/abs/2612.16943v1",
+          "title": "Budgeted Memory Updates and Selective High-Resolution Refinement for Few-Shot Industrial Anomaly Detection",
+          "summary": "Few-shot industrial inspection must rank an image for rejection and localize defects using only a few normal references. We compare nearest-template difference, official AnomalyDINO, and a resolution-routed variant on six VisA categories. All three methods share the same support filenames at 1, 2, 4, and 8 shots for three seeds. Our variant scores every image at 448 pixels, screens low-score candidates at 224 before updating the 448 memory bank, and replaces maps at 896 only for images flagged by the final 448 score. In the one-shot setting, mean image AUROC is 62.66 for template difference, 94.66 for official AnomalyDINO, and 95.35 for the variant. The variant raises pixel AUROC from 97.67 to 98.46. We compare the 448 scores before and after candidate admission and rescoring. At the fixed one-shot threshold, updates lower the false-positive rate from 48.07% to 26.46% and reduce recall from 94.22% to 90.17%. Five observed errors show which defects the 448 alarm misses and where normal items still trigger 896 maps. Code and experiment details are in our https://github.com/snowgoose1975/Few-Shot-Industrial-Visual-Anomaly-Detection.",
+          "published": "2026-12-10T15:37:40Z",
+          "updated": "2026-12-10T15:37:40Z",
+          "authors": [
+            "Zicong Chen",
+            "Siyuan Yu"
+          ],
+          "categories": [
+            "cs.CV"
+          ],
+          "pdfUrl": "https://arxiv.org/pdf/2612.16943v1"
+        }
+      ]
+    },
+    {
+      "id": "adversarial-attacks",
+      "name": "对抗攻击",
+      "papers": [
+        {
+          "id": "http://arxiv.org/abs/2612.17175v1",
+          "title": "Enhanced Scalable, Generalizable, and Transferrable Cross-Domain Invariant Network Analysis and Intrusion Detection System Using Deep Learning",
+          "summary": "Network domain specific Intrusion Detection Systems(IDS) have diversified to target specific domains or specific attacks per domain, creating a large number of them. Different features, protocols and data scales are the major contributing factors towards this direction. In This study, we propose a cross domain Scalable, generalizable, and transferrable framework we call SGT-CD-IDS-FI_V2 for detecting attacks on three network domains (general, MQTT protocol, and Industrial IoT) for the purpose of centralizing these IDS systems and detecting invariant features across the network types using deep learning (DL). We carefully selected 3 datasets from different domains( CICIDS_2017, MQTT_IDS_2020, and Wustl_IIoT_2021) involving 15 individual scenarios containing 13 attacks within their binary classification data for generalizability, alongside 3 merged scenarios for scalability test and as 6 pairs for train-on- source test on target transferability test. A Neural network architecture with the Adam solver is used for the generalizability and scalability scenarios(15 + 3), followed by a Domain Adversarial NN(DANN) for Transfer Learning(TL) cross-domain transferability test (3 datasets, 6 source-target pairs) in which we conducted 3 experiments in with a total of 18 executions. The NN-Adam achieved high performance in 12 performance metrics across the generalizability and scalability tests, and DANN_3 meaningfully transferred in two source-target pairs.",
+          "published": "2026-12-10T17:40:03Z",
+          "updated": "2026-12-10T17:40:03Z",
+          "authors": [
+            "Georg Thamer Francis",
+            "Selim Akyokus"
+          ],
+          "categories": [
+            "cs.CR",
+            "cs.AI"
+          ],
+          "pdfUrl": "https://arxiv.org/pdf/2612.17175v1"
+        },
+        {
+          "id": "http://arxiv.org/abs/2612.16802v1",
+          "title": "SPOT: Feature Presence Guided Gradient Inversion Attacks on Healthcare Data",
+          "summary": "Gradient inversion attacks (GIAs) pose a serious privacy threat to federated learning (FL), as they enable an adversary to reconstruct private training data from shared gradients. However, most existing GIAs primarily focus on image data and overlook a critical privacy-sensitive application domain, i.e., clinical records of healthcare data. Unlike images, clinical records are often represented as high-dimensional, sparse, and discrete multi-hot vectors. The unique discrete nature of this data makes existing image-based optimization methods unsuitable for direct application. Existing attacks targeting this data type still suffer from two major limitations. Some methods fail under large batch sizes because the gradients of multiple samples become highly mixed. Others rely on auxiliary data to guide the reconstruction process, making their effectiveness highly dependent on the distributional similarity between the auxiliary data and the victim's private data. These limitations make current methods unsuitable for practical FL scenarios. In this work, we demonstrate that existing studies still underestimate the privacy risks of FL over clinical multi-hot data by proposing a GIA that does not rely on auxiliary datasets and remains effective in large-batch scenarios. To achieve this, we first extract feature-level information from the shared gradients to identify which clinical features are likely to be present in the private batch. We then incorporate this information as structural constraints during optimization, thereby reducing the search space and improving the attack success rate. We conduct extensive experiments on real-world datasets across MLP and Transformer models, demonstrating that our attack achieves an overall improvement of 38.6% over existing methods.",
+          "published": "2026-12-10T14:03:42Z",
+          "updated": "2026-12-10T14:03:42Z",
+          "authors": [
+            "Yingying Huang",
+            "Zirui Gong",
+            "Jianting Ning",
+            "Min Luo",
+            "Zongyang Zhang",
+            "Leo Yu Zhang"
+          ],
+          "categories": [
+            "cs.LG",
+            "cs.CR"
+          ],
+          "pdfUrl": "https://arxiv.org/pdf/2612.16802v1"
+        },
+        {
+          "id": "http://arxiv.org/abs/2612.16775v1",
+          "title": "An Industry Experience on Exploring Attack Scenario Generation for Automotive Ethernet: Focus on DoIP",
+          "summary": "The growth of connected vehicles creates a pressing need for in-vehicle cybersecurity solutions, particularly intrusion detection (IDS) and response systems, to address the evolving threat landscape. As attack techniques become more sophisticated, adaptive machine learning (ML)-based mechanisms are essential for detecting current and emerging threats. However, safety, cost, and ethical constraints limit the feasibility of testing diverse attack scenarios on real vehicles, which leads to a scarcity of representative attack data. To address this challenge, we present an approach for generating synthetic attack data for Diagnostics over IP (DoIP) in Automotive Ethernet networks. Using a controlled Hardware-in-the-Loop (HiL) setup, we simulate representative on-board attack scenarios and capture both benign and malicious traffic that reflects protocol behavior, payload structures, and adversarial patterns. Beyond data generation, we assess the usefulness of the resulting dataset for IDS development by extracting Indicators of Compromise (IoCs) and evaluating baseline machine-learning classifiers. The results show that the generated traffic contains distinguishable attack characteristics that can support learning-based detection. This work provides a practical foundation for data-driven security research in automotive networks to advance IDS development in connected vehicle environments.",
+          "published": "2026-12-10T13:46:42Z",
+          "updated": "2026-12-10T13:46:42Z",
+          "authors": [
+            "Deborah Amanor",
+            "Kuo-Yun Liang",
+            "Mahshid Helali Moghadam",
+            "Jan Tobias Mühlberg"
+          ],
+          "categories": [
+            "cs.CR",
+            "cs.SE"
+          ],
+          "pdfUrl": "https://arxiv.org/pdf/2612.16775v1"
+        }
+      ]
+    }
+  ]
+}
