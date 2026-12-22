@@ -1,29 +1,263 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-21",
-  "generatedAt": "2026-12-21T05:59:36.324Z",
-  "startedAt": "2026-12-21T05:58:41.600Z",
+  "date": "2026-12-22",
+  "generatedAt": "2026-12-22T06:54:19.473Z",
+  "startedAt": "2026-12-22T06:53:23.031Z",
   "source": "arXiv API",
   "maxResultsPerQuery": 100,
   "mode": "rolling-window-incremental",
-  "windowStart": "2026-12-20T03:26:58.646Z",
-  "windowEnd": "2026-12-21T05:58:41.600Z",
+  "windowStart": "2026-12-21T03:59:36.324Z",
+  "windowEnd": "2026-12-22T06:53:23.031Z",
   "historicalPaperCount": 6242,
   "topics": [
     {
       "id": "multimodal-llm-distillation",
       "name": "多模态大语言模型蒸馏",
-      "papers": []
+      "papers": [
+        {
+          "id": "http://arxiv.org/abs/2612.34218v1",
+          "title": "MLLM-guided Visible-Event Moving Object Detection with Motion-Discriminative Learning",
+          "summary": "Compared with conventional object detection, moving object detection (MOD) requires distinguishing moving targets from stationary objects, which often appear as confusing distractors. Existing MOD methods primarily focus on visible-event feature fusion, while overlooking motion-discriminative representations, leading to false detections of stationary objects. To address these challenges, we propose MotionDet, a multimodal large language model (MLLM)-guided visible-event moving object detection framework. MotionDet adopts a dual-branch Deformable Detection Transformer (Deformable DETR) to independently process visible and event streams, followed by lightweight feature fusion for detection. Specifically, we leverage the semantic knowledge and visual grounding capabilities of MLLMs to generate informative modality-specific object queries, providing semantically guided initialization for DETR. To further enhance motion discrimination, we introduce a Motion-Discriminative Learning (MDL) module with two complementary objectives that promote intra-modal motion discrimination and cross-modal feature alignment. To eliminate the computational cost of online MLLM inference, we further develop MotionDet-SD, which distills MLLM-derived regional semantic knowledge into a lightweight student query generator, enabling efficient MLLM-free inference. Extensive experiments on the DSEC-MOD and DELIVER-MOD benchmarks demonstrate that MotionDet achieves competitive state-of-the-art performance, while MotionDet-SD provides a favorable trade-off between detection accuracy and inference latency. Qualitative results further demonstrate the robustness of our methods under adverse weather and sensor degradation.",
+          "published": "2026-12-21T07:46:55Z",
+          "updated": "2026-12-21T07:46:55Z",
+          "authors": [
+            "Qianjun Zhang",
+            "Jie Liao",
+            "Hao Zhou",
+            "Wanan Liu",
+            "Donghai Zhai",
+            "Xu Zhang",
+            "Jin Yuan",
+            "Zichen Xu",
+            "Shuai Ma"
+          ],
+          "categories": [
+            "cs.CV"
+          ],
+          "pdfUrl": "https://arxiv.org/pdf/2612.34218v1"
+        },
+        {
+          "id": "http://arxiv.org/abs/2612.34196v1",
+          "title": "DemoChain: Decoupled Motion-Chain for Multi-Action Video Generation",
+          "summary": "Multi-action human video generation aims to produce a video where a character performs a coherent sequence of multiple actions from reference images and textual prompts. Existing Image-to-Video (I2V) models often fail to produce complete, logically ordered motions due to inherent difficulties in complex temporal reasoning. In this work, we present DemoChain, a novel decoupled paradigm that reframes this problem by separating high-level action planning from low-level visual rendering. Our core idea is to distill physical motion priors from Multimodal Large Language Models (MLLMs) in a \"Motion-Chain\" manner to guide the generation process. First, in the action planning stage, we introduce the Key Motion Reasoning module, which leverages the physical motion priors embedded in the MLLM to generate fine-grained and descriptive prompts. This translates a concise user prompt into fine-grained textual descriptions capturing the latent kinematic principles of each action. Subsequently, to better leverage the distilled physical priors, we propose a Motion Prior Visualization module. By visualizing the descriptions with an image proxy and then purifying them into background-invariant skeleton sequences, this module translates abstract textual priors into explicit geometric constraints. These skeletons are then served as direct spatiotemporal guidance for a pretrained I2V model, steering the generation process to ensure precise motion execution while maintaining character consistency. Experiments on our Multi-Action Human Animation (MAHA) benchmark show that DemoChain significantly outperforms existing I2V models and specialized methods in action integrity and motion fidelity. Code will be publicly available on GitHub.",
+          "published": "2026-12-21T07:28:51Z",
+          "updated": "2026-12-21T07:28:51Z",
+          "authors": [
+            "Xuehan Hou",
+            "Hongyu Zhang",
+            "Ailing Zhang",
+            "Ruochong Zheng",
+            "Yufan Deng",
+            "Yuxin Qin",
+            "Mulan Yang",
+            "Chang Liu",
+            "Jie Chen"
+          ],
+          "categories": [
+            "cs.CV",
+            "cs.AI"
+          ],
+          "pdfUrl": "https://arxiv.org/pdf/2612.34196v1"
+        },
+        {
+          "id": "http://arxiv.org/abs/2612.34092v1",
+          "title": "Distilling World Understanding from Video Generators for Robot Control",
+          "summary": "Video generation models have shown promising results in robot control through future scene generation supported by their implicit understanding of the physical world. However, generating realistic textures does not guarantee an accurate representation of physical properties such as depth and motion, which are important for robot control. To leverage Knowledge for Robot control from the implicit Understanding in video Generators, we propose KRUG, a two-stage framework based on generation as understanding. To activate this implicit world understanding, we apply multimodal instruction tuning to a pretrained video generator using a small amount of multimodal data, yielding a single World Understanding Expert that generates depth, surface normals, segmentation masks, or optical flow conditioned on modality-specific instructions. The challenge is to transfer this understanding to a student policy that uses RGB as its only visual input. We introduce World-to-Action Distillation (W2AD), which uses the expert as a frozen teacher and aligns features retrieved from the teacher and student using the same action queries to guide action prediction. For model training, we construct a multimodal embodied AI dataset by annotating RGB videos from nine sources, with 600,000 training clips and over 1,200 hours counted across available modalities. KRUG achieves strong performance on RoboTwin 2.0 and advances the state of the art on DexJoCo with an average success rate of 60.4%.",
+          "published": "2026-12-21T06:07:58Z",
+          "updated": "2026-12-21T06:07:58Z",
+          "authors": [
+            "Zhijing Cheng",
+            "Xuancheng Zhang",
+            "Jizhe Wang",
+            "Qianying Tang",
+            "Xuetao Liu",
+            "Yu Liu",
+            "Xun Yang"
+          ],
+          "categories": [
+            "cs.CV"
+          ],
+          "pdfUrl": "https://arxiv.org/pdf/2612.34092v1"
+        }
+      ]
     },
     {
       "id": "diffusion-models",
       "name": "扩散模型",
-      "papers": []
+      "papers": [
+        {
+          "id": "http://arxiv.org/abs/2612.34255v1",
+          "title": "VS-Code Bench: Evaluating Coding Agents as General-Purpose Visual Problem Solvers",
+          "summary": "Visual generative models based on diffusion or flow matching produce high-fidelity images and videos by aligning prompts with visual content in learned latent spaces. These spaces are opaque: when generation or editing fails, the error is difficult to trace directly to its source or correct in isolation. In contrast, programs offer an explicit, compositional alternative. Building on this explicit representation, coding agents powered by multimodal large language models can reason about a scene and compose it from visual primitives (e.g., in SVG, Pillow, or Blender), enabling precise control over task requirements while making individual drawing operations traceable to editable code. Moreover, executable code provides a shared interface for image and video generation, editing, and pixel-level prediction, allowing language models to tackle all task types through the same autoregressive next-token prediction mechanism. To study how well coding agents turn reasoning into visual outputs through code, we introduce ViSual-Code Bench (VS-Code Bench), extending multimodal evaluation beyond visual understanding to visual production and pixel-level prediction. VS-Code Bench comprises 1,373 instances, with 523 for image generation and editing, 500 for video generation and editing, and 350 for seven pixel-level vision tasks. We compare language models against open-source visual generative models and task-specific vision models using source-derived evaluation criteria, with documented adaptations. Coding agents excel at structured tasks and can even transfer styles across subjects. Their strengths extend to pixel-level prediction, where GPT-6.3 Astra with Codex beats specialists on five of seven tasks, though its denoising lead hinges on one exact reconstruction. Yet visual generators still lead on some appearance and motion metrics, pointing to a gap between precision and realism.",
+          "published": "2026-12-21T08:11:29Z",
+          "updated": "2026-12-21T08:11:29Z",
+          "authors": [
+            "Lai Wei",
+            "Yatai Li",
+            "Junhao Zhou",
+            "Xing Wang",
+            "Jin Wang",
+            "Xiaoyu Chen",
+            "Xuerui Qiu",
+            "Xiangyu Zou",
+            "Jun Lan",
+            "Huijia Zhu",
+            "Weiqiang Wang",
+            "Yue Wang",
+            "Linghe Kong",
+            "Weiran Huang"
+          ],
+          "categories": [
+            "cs.CV",
+            "cs.AI"
+          ],
+          "pdfUrl": "https://arxiv.org/pdf/2612.34255v1"
+        },
+        {
+          "id": "http://arxiv.org/abs/2612.34197v1",
+          "title": "ContextPainter: Negative Context and Positive Local Modulation for Video Inpainting and Outpainting",
+          "summary": "Recent diffusion-based video painting methods achieve strong generative quality, yet supporting both video inpainting and outpainting within a shared model remains challenging. Outpainting requires strong generative capacity for large missing regions, but this can cause undesired object regeneration in inpainting when the model relies on misleading cues such as residual shadows. Both tasks also suffer from boundary artifacts due to insufficient use of nearby context. In this paper, we propose ContextPainter, a diffusion-based framework that performs both inpainting and outpainting within a single model, which adopts a ControlNet-style conditional branch to preserve the base model prior and incorporate conditional information efficiently. ContextPainter predicts a token-wise Feature Reliability Map to characterize reliable background, unreliable masked regions, and partially reliable shadow regions. Conditioned on this reliability, we apply two complementary self-attention logit modulations: Negative Context Modulation and Positive Local Modulation. Negative Context Modulation suppresses attention from reliable queries to unreliable keys, reducing undesired object regeneration while improving background fidelity. Positive Local Modulation encourages unreliable queries to aggregate reliable evidence from local neighborhoods, improving context consistency around the mask boundary. Experiments demonstrate that ContextPainter achieves state-of-the-art overall performance on both video inpainting and outpainting.",
+          "published": "2026-12-21T07:28:52Z",
+          "updated": "2026-12-21T07:28:52Z",
+          "authors": [
+            "Lina Lei",
+            "Fan Li",
+            "Chenyang Wu",
+            "Chun-Le Guo",
+            "Yuang Meng",
+            "Xinran Qin",
+            "Dehong Kong",
+            "Renjing Pei",
+            "Chongyi Li"
+          ],
+          "categories": [
+            "cs.CV"
+          ],
+          "pdfUrl": "https://arxiv.org/pdf/2612.34197v1"
+        },
+        {
+          "id": "http://arxiv.org/abs/2612.34189v1",
+          "title": "Motion Planning Before Pixel Synthesis in Image-to-Video Generation",
+          "summary": "Video diffusion models can render strikingly realistic collisions yet send objects flying, make them vanish, or stop a collision chain early. Existing methods guide denoising with physical supervision or supply external motion controls. We identify motion-state leakage as a shortcut in standard diffusion training, which couples motion reasoning with pixel synthesis. At most noise levels, noisy target frames reveal which objects move, allowing the denoiser to recover part of the collision outcome without inferring it from the initial scene. Motivated by this finding, we present Augur, an image-to-video model that plans motion before it paints the pixels. Given the first frame and prompt, a physicist pass groups pixels into objects and predicts their motion, and a painter pass of the same model renders the video along that plan. To supply object-level physics supervision at scale and evaluate collisions beyond visual fidelity, we introduce ChainReaction-52K, with 52K videos of 13.7K simulated scenes spanning 420 mechanisms. Within the same mechanism, a small change in release height can determine whether a ball reaches the next object. Per-object 3D trajectories supervise the plan and let us score which objects move and in what direction. On held-out scenes, Augur achieves 18% to 54% higher direction-aware balanced accuracy than four physics-aware methods and standard fine-tuning. It scores 83.2% on Cosmos3-Edge and 84.7% on Wan2.2-TI2V-5B while maintaining comparable visual quality.",
+          "published": "2026-12-21T07:23:22Z",
+          "updated": "2026-12-21T07:23:22Z",
+          "authors": [
+            "Qingran Cai",
+            "Huaiyu Wu",
+            "Shaobo Cui"
+          ],
+          "categories": [
+            "cs.CV"
+          ],
+          "pdfUrl": "https://arxiv.org/pdf/2612.34189v1"
+        },
+        {
+          "id": "http://arxiv.org/abs/2612.34167v1",
+          "title": "SpanBench: When Does Bidirectional Generation Help? Masked Diffusion for Multi-Span Infilling and Local Editing",
+          "summary": "Masked diffusion lets Dream-Coder fill several gaps at once, but the editor must choose their lengths in advance. We compare Dream-Coder with Qwen2.5-Coder 7B, the autoregressive model used to initialize it. SpanBench is a diagnostic suite for Python programs and English Wikipedia passages. Most tasks test whether a model can repeat a usable name. We removed one identifier from eight places in each of 29 development programs. Any consistent replacement that passed the tests counted. We gave Dream-Coder one mask token per gap regardless of the original name's length. It solved all 29 on the first try. Qwen solved 22 when asked for all eight names together with a one-token hint. With three masks per gap for Dream-Coder and a three-token hint for Qwen, both solved 21. Qwen could use more or fewer tokens than suggested. When we copied its first answer to every gap, 25 programs passed. The difference between copying and asking for all eight names was inconclusive. Neither model clearly led on held-out renames or edits to function definitions and calls. Restricting renames to marked words preserved the surrounding text by construction. When a coding assistant knows which sites share a name, it can ask for the name once, reuse it at those sites and run the tests.",
+          "published": "2026-12-21T07:00:35Z",
+          "updated": "2026-12-21T07:00:35Z",
+          "authors": [
+            "Ashraf Shaik"
+          ],
+          "categories": [
+            "cs.LG",
+            "cs.CL",
+            "cs.SE"
+          ],
+          "pdfUrl": "https://arxiv.org/pdf/2612.34167v1"
+        },
+        {
+          "id": "http://arxiv.org/abs/2612.34155v1",
+          "title": "Learning near-identity transport from unlabelled particle snapshots",
+          "summary": "Two point clouds can be close in Wasserstein distance while the particles generating them move substantially farther. We ask how many particles resolve the velocity of the distribution when the particle identities have been erased. In a periodic Sobolev model we obtain matching minimax bounds for the normalized transport displacement with an unknown source density. The risk depends on the lag, signal amplitude and physical movement through a frequency sum. For order-one velocities, the necessary and sufficient consistency conditions are $Nh^2\\to\\infty$ for independent snapshots, $Nh\\to\\infty$ under a diffusive movement bound, and $N\\to\\infty$ under an order-$h$ movement bound. A monotone inverse equation attains these rates using the difference of empirical measures. A restriction to convex residual maps with $J$ supporting planes adds a sharp $J^{-2/d}$ term to squared field risk. We also give conditions for accelerated fitting across bursts, a two-lag temporal lower bound and a positive Euler correction for an integrated fast process. Equal first-order density expansions and equal covariances can coexist with different tail classes. Experiments compare fixed and resampled clouds, nonlinear inversion, two-dimensional diffusion, chemotaxis and a trading model with feedback. They exhibit both substantial savings from initialization and a reversal when the sequence of fits changes abruptly.",
+          "published": "2026-12-21T06:51:50Z",
+          "updated": "2026-12-21T06:51:50Z",
+          "authors": [
+            "E. Li",
+            "W. Cheng",
+            "J. Wong"
+          ],
+          "categories": [
+            "cs.LG",
+            "math.PR"
+          ],
+          "pdfUrl": "https://arxiv.org/pdf/2612.34155v1"
+        },
+        {
+          "id": "http://arxiv.org/abs/2612.34143v1",
+          "title": "KinePart: Self-Discovered Kinematic Part States for 4D Controllable Video World Models",
+          "summary": "Video world models require precise, disentangled 3D control over both camera ego-motion and dynamic foreground objects. However, existing 3D-aware frameworks typically represent each object as a single monolithic proxy, leaving fine-grained articulated motion to the generative prior, while point-based and parametric alternatives either lack compact part-level handles or remain restricted to specific categories. We introduce KinePart, a video world model for part-level 4D control that jointly directs camera trajectories and articulated part dynamics from a reference image. At the core of our approach is the Kinematic Part State (KPS), a compact representation pairing a static background point cloud with oriented part ellipsoids governed by continuous-time SE(3) trajectories in a shared world frame. Given monocular videos, we discover category-agnostic, piecewise-rigid parts by partitioning 3D point tracks via motion-rigidity spectral clustering, and parameterize each part trajectory with a dual polynomial-Fourier basis to suppress tracking jitter and interpolate occlusions. Using canonical principal-axis color coding to resolve axial rotational ambiguities, we then project the KPS into pixel-aligned RGB, depth, and mask control maps, conditioning a frozen video diffusion backbone via a lightweight adapter. This explicit formulation naturally supports training-free part-level edits, including motion freezing, amplification, and temporal retiming. For scalable training and benchmarking, we build an automated monocular annotation pipeline and curate KineParts-106K, a dataset of 106.5K real-world video clips annotated with captions and 4D part trajectories. Extensive experiments show that KinePart achieves an FVD of 28.8 and reduces endpoint tracking error by 65.4% and 67.2% relative to 4Director and VerseCrafter, respectively, while preserving object identity and camera fidelity.",
+          "published": "2026-12-21T06:45:27Z",
+          "updated": "2026-12-21T06:45:27Z",
+          "authors": [
+            "Quanhui Tang",
+            "Daiguo Zhou",
+            "Peng Zhang",
+            "Fei Wang",
+            "Jian Luan",
+            "Siyu Zhu"
+          ],
+          "categories": [
+            "cs.CV"
+          ],
+          "pdfUrl": "https://arxiv.org/pdf/2612.34143v1"
+        }
+      ]
     },
     {
       "id": "test-time-adaptation",
       "name": "测试时领域自适应",
-      "papers": []
+      "papers": [
+        {
+          "id": "http://arxiv.org/abs/2612.34146v1",
+          "title": "REPRISE: Efficient Long-Context Diffusion Inference via Distillation through Reused KV Caches",
+          "summary": "Bidirectional diffusion language models repeatedly recompute key-value (KV) states for long prompts during generation, incurring substantial inference cost. Sparse attention and cache reuse reduce this cost; adapting models to these approximate states helps preserve generation quality. We propose REPRISE, which distills a frozen dense teacher into a student using sparse attention and reused caches. Selective replay exploits generation refreshes that overwrite historical generation KV, rebuilding only the cache computations required by selected predictions so later losses train prompt-cache construction. Inference combines sparse prompt attention with separate prompt and generation refresh schedules. We evaluate UltraLLaDA-8B on RULER and LongBench V1/V2. Under shared parallel decoding, REPRISE achieves 5.05$\\times$ and 1.55$\\times$ complete-generation speedups over Dual Cache on RULER 32K and LongBench V1 subsets, respectively, with an 8.59-point RULER score gain. In matched later-block tests with fixed trajectories and identical selected losses, selective replay matches the gradients of activation-checkpointed full-history reconstruction using only 8.7-17.6% of its update time and 22.4-46.6% of its peak GPU memory. REPRISE is available at https://anonymous.4open.science/r/REPRISE-1454/.",
+          "published": "2026-12-21T06:46:12Z",
+          "updated": "2026-12-21T06:46:12Z",
+          "authors": [
+            "Qian Xu",
+            "Feng Zhang",
+            "Wenhao Li",
+            "Yuhao Shen",
+            "Jinyang Wu",
+            "Yifei Xia",
+            "Haofeng Xu",
+            "Kun Chen",
+            "Jun Zhang",
+            "Mengsi Lyu",
+            "Zhou You",
+            "Ruidi Zhu",
+            "Lingxiao Wang",
+            "Tiezhu Gao",
+            "Yonghua Lin",
+            "Zhuo Chen",
+            "Xiaoyong Du"
+          ],
+          "categories": [
+            "cs.CL"
+          ],
+          "pdfUrl": "https://arxiv.org/pdf/2612.34146v1"
+        },
+        {
+          "id": "http://arxiv.org/abs/2612.34117v1",
+          "title": "Adaptive MOSUM: Testing for Multiscale Change-Points in High-Dimensional Time Series",
+          "summary": "This paper proposes an adaptive moving sum (A-MOSUM) procedure for detecting changes at multiple scales in high-dimensional time series. The moving sum (MOSUM) method is widely used for multiple change-point detection, but its performance depends critically on the choice of window size. Short windows help distinguish closely spaced changes, while long windows help detect weak, isolated changes. The proposed procedure aggregates MOSUM statistics across components using an $\\ell^2$-norm and takes the maximum over locations and bandwidths. A central challenge is to account for temporal and cross-sectional dependence in calibrating the multiscale maximum. We establish a Gaussian approximation under weak dependence and show that, after componentwise standardization, a single scalar adjustment suffices to calibrate the entire multiscale scan. With sufficiently many time series, cross-sectional averaging enables accurate calibration even for short temporal windows. We develop a feasible calibration procedure and establish its asymptotic validity and power. For the oracle procedure, we establish consistency of the estimated number and locations of change points and derive uniform error bounds for the estimated jump sizes. We illustrate the proposed method through simulation studies and an analysis of COVID-19 data across age groups in Brazil.",
+          "published": "2026-12-21T06:27:22Z",
+          "updated": "2026-12-21T06:27:22Z",
+          "authors": [
+            "Jiaqi Li",
+            "Hangcen Zou",
+            "Michel Ferreira Cardia Haddad",
+            "Likai Chen"
+          ],
+          "categories": [
+            "stat.ME",
+            "math.ST"
+          ],
+          "pdfUrl": "https://arxiv.org/pdf/2612.34117v1"
+        }
+      ]
     },
     {
       "id": "automated-essay-scoring",
@@ -33,12 +267,133 @@
     {
       "id": "knowledge-tracing",
       "name": "知识追踪",
-      "papers": []
+      "papers": [
+        {
+          "id": "http://arxiv.org/abs/2612.34239v1",
+          "title": "Where Does Capability Go? Decomposing the Cost of Compressing LLMs into Recurrent-Depth Students",
+          "summary": "Compressing a large language model into a smaller student trades away capability, but it is rarely clear which capability is lost or why. We study this with Progressive Fold Compression~(\\pfc): we distill Qwen3-4B into recurrent-depth students that share and iterate a block of middle layers, storing 22.6\\% fewer parameters. A controlled ladder of four models trained under one recipe attributes the MMLU gap, step by step, to the distillation recipe ($-25.0$pp), capacity compression from folding ($-9.2$pp), and reduced effective depth ($-11.1$pp). Near-chance natural language understanding (NLU) accuracy is not intrinsic to distillation: a full-capacity student retains 44.9\\% MMLU. At equal stored parameters, folding beats an identically trained non-shared student on perplexity, and on NLU against a single run that collapses. Fold placement trades perplexity for knowledge, and NLU collapse is placement- and budget-sensitive: one placement collapses in all three seeds until the per-GPU batch, and hence the token budget, is doubled. A jointly trained halting policy lowers expected fold FLOPs by up to 48.6\\% under soft-mix evaluation. Post-hoc fine-tuning on teacher reasoning traces and RL raise GSM8K from 3.9\\% to 31.2\\% at full capacity but to at most 8.4\\% when folded, while MMLU moves by at most 3.4pp.",
+          "published": "2026-12-21T07:59:06Z",
+          "updated": "2026-12-21T07:59:06Z",
+          "authors": [
+            "Da-Yi Wu",
+            "Xuyang Wu"
+          ],
+          "categories": [
+            "cs.CL",
+            "cs.AI"
+          ],
+          "pdfUrl": "https://arxiv.org/pdf/2612.34239v1"
+        },
+        {
+          "id": "http://arxiv.org/abs/2612.34066v1",
+          "title": "Value-Flow DPO: Single-Stage Preference Optimization Provably Equivalent to RLHF",
+          "summary": "Direct preference optimization (DPO) aligns language models in a single training stage, offering a simpler and more stable alternative to the two-stage pipeline of reinforcement learning from human feedback (RLHF). Yet despite being derived from the RLHF objective, DPO fails to reproduce the desirable properties of RLHF: it learns only from offline preference data without on-policy learning, and it does not effectively regularize the policy toward the reference model. In this paper, we first prove that DPO provably deviates from RLHF in both respects. We then trace this inequivalence to a gap in DPO's derivation: the change of variables from rewards to Q-functions silently drops the reward-boundedness constraint that makes RLHF's KL-regularized RL stage well posed. Reinstating this constraint, which takes the form of a Bellman constraint on Q-functions, yields Value-Flow Direct Preference Optimization (VfDPO). We prove that VfDPO is equivalent to RLHF and thus inherits its bound on the divergence from the reference policy. Crucially, the Bellman constraint induces a value flow, from which VfDPO takes its name: it propagates both the successor Q-values and the reference log-probability into the current Q-value, carrying out KL-regularized RL through dynamic programming. Experiments show that VfDPO clearly outperforms DPO and its variants, while keeping the policy closer to the reference model and mitigating the forgetting of general capabilities. To our knowledge, VfDPO is the first single-stage preference optimization method that is provably equivalent to RLHF.",
+          "published": "2026-12-21T05:36:22Z",
+          "updated": "2026-12-21T05:36:22Z",
+          "authors": [
+            "Tian Xu",
+            "Bohan Yang",
+            "Chenyang Wang",
+            "Runze Wang",
+            "Zhiheng Yao",
+            "Yi-Chen Li",
+            "Pengyuan Wang",
+            "Yang Yu"
+          ],
+          "categories": [
+            "cs.LG"
+          ],
+          "pdfUrl": "https://arxiv.org/pdf/2612.34066v1"
+        }
+      ]
     },
     {
       "id": "prompt-learning",
       "name": "提示学习",
-      "papers": []
+      "papers": [
+        {
+          "id": "http://arxiv.org/abs/2612.34255v1",
+          "title": "VS-Code Bench: Evaluating Coding Agents as General-Purpose Visual Problem Solvers",
+          "summary": "Visual generative models based on diffusion or flow matching produce high-fidelity images and videos by aligning prompts with visual content in learned latent spaces. These spaces are opaque: when generation or editing fails, the error is difficult to trace directly to its source or correct in isolation. In contrast, programs offer an explicit, compositional alternative. Building on this explicit representation, coding agents powered by multimodal large language models can reason about a scene and compose it from visual primitives (e.g., in SVG, Pillow, or Blender), enabling precise control over task requirements while making individual drawing operations traceable to editable code. Moreover, executable code provides a shared interface for image and video generation, editing, and pixel-level prediction, allowing language models to tackle all task types through the same autoregressive next-token prediction mechanism. To study how well coding agents turn reasoning into visual outputs through code, we introduce ViSual-Code Bench (VS-Code Bench), extending multimodal evaluation beyond visual understanding to visual production and pixel-level prediction. VS-Code Bench comprises 1,373 instances, with 523 for image generation and editing, 500 for video generation and editing, and 350 for seven pixel-level vision tasks. We compare language models against open-source visual generative models and task-specific vision models using source-derived evaluation criteria, with documented adaptations. Coding agents excel at structured tasks and can even transfer styles across subjects. Their strengths extend to pixel-level prediction, where GPT-6.3 Astra with Codex beats specialists on five of seven tasks, though its denoising lead hinges on one exact reconstruction. Yet visual generators still lead on some appearance and motion metrics, pointing to a gap between precision and realism.",
+          "published": "2026-12-21T08:11:29Z",
+          "updated": "2026-12-21T08:11:29Z",
+          "authors": [
+            "Lai Wei",
+            "Yatai Li",
+            "Junhao Zhou",
+            "Xing Wang",
+            "Jin Wang",
+            "Xiaoyu Chen",
+            "Xuerui Qiu",
+            "Xiangyu Zou",
+            "Jun Lan",
+            "Huijia Zhu",
+            "Weiqiang Wang",
+            "Yue Wang",
+            "Linghe Kong",
+            "Weiran Huang"
+          ],
+          "categories": [
+            "cs.CV",
+            "cs.AI"
+          ],
+          "pdfUrl": "https://arxiv.org/pdf/2612.34255v1"
+        },
+        {
+          "id": "http://arxiv.org/abs/2612.34189v1",
+          "title": "Motion Planning Before Pixel Synthesis in Image-to-Video Generation",
+          "summary": "Video diffusion models can render strikingly realistic collisions yet send objects flying, make them vanish, or stop a collision chain early. Existing methods guide denoising with physical supervision or supply external motion controls. We identify motion-state leakage as a shortcut in standard diffusion training, which couples motion reasoning with pixel synthesis. At most noise levels, noisy target frames reveal which objects move, allowing the denoiser to recover part of the collision outcome without inferring it from the initial scene. Motivated by this finding, we present Augur, an image-to-video model that plans motion before it paints the pixels. Given the first frame and prompt, a physicist pass groups pixels into objects and predicts their motion, and a painter pass of the same model renders the video along that plan. To supply object-level physics supervision at scale and evaluate collisions beyond visual fidelity, we introduce ChainReaction-52K, with 52K videos of 13.7K simulated scenes spanning 420 mechanisms. Within the same mechanism, a small change in release height can determine whether a ball reaches the next object. Per-object 3D trajectories supervise the plan and let us score which objects move and in what direction. On held-out scenes, Augur achieves 18% to 54% higher direction-aware balanced accuracy than four physics-aware methods and standard fine-tuning. It scores 83.2% on Cosmos3-Edge and 84.7% on Wan2.2-TI2V-5B while maintaining comparable visual quality.",
+          "published": "2026-12-21T07:23:22Z",
+          "updated": "2026-12-21T07:23:22Z",
+          "authors": [
+            "Qingran Cai",
+            "Huaiyu Wu",
+            "Shaobo Cui"
+          ],
+          "categories": [
+            "cs.CV"
+          ],
+          "pdfUrl": "https://arxiv.org/pdf/2612.34189v1"
+        },
+        {
+          "id": "http://arxiv.org/abs/2612.34022v1",
+          "title": "Experience Prompting: In-context Adaptation to Object Physics in Video Models",
+          "summary": "Video generative models hold great promise as visual world models for embodied agents. However, their predictions rely largely on appearance priors from pre-training (e.g., how brittle an object looks in a static image), rather than on the agent's visual experience with the objects at hand and the physical properties it reveals. We introduce in-context adaptation to object physics, a new task in which a video model must base its predictions on observed physical behavior. Given one or more reference videos showing how objects respond to physical interactions, the model generates videos of the same objects in new scenarios consistent with the demonstrated physical properties. This prior experience may come from the same scene (e.g., collected by a robot), or may need to be generalized across environments, actions, and embodiments. To tackle this task, we propose Experience Prompting, which prompts a pre-trained video generative model with these reference videos through ControlNet branches that extract behavioral evidence from them. We construct a diverse simulation dataset spanning varying degrees of restitution, plastic deformation, and fracture, with reference-query pairs involving different interactions. Trained only on this synthetic data, our model generalizes to real-world scenarios and human-object interactions, transfers physical properties across interactions, and composes evidence from multiple references. After task-specific fine-tuning, it predicts the consequences of actions in physics-aware tasks on simulated and real robots.",
+          "published": "2026-12-21T04:52:38Z",
+          "updated": "2026-12-21T04:52:38Z",
+          "authors": [
+            "Zitian Tang",
+            "Jerry Xia",
+            "Yinghua Zhou",
+            "Evan Luo",
+            "Maria Yan Ma",
+            "Adwith Mukherjee",
+            "Zilai Zeng",
+            "Nate Gillman",
+            "Chen Sun"
+          ],
+          "categories": [
+            "cs.CV"
+          ],
+          "pdfUrl": "https://arxiv.org/pdf/2612.34022v1"
+        },
+        {
+          "id": "http://arxiv.org/abs/2612.33985v1",
+          "title": "Improving MiniCPM5-1B Reasoning with Dual-Track Distillation, Tiny Giant, and Mosaic Decode",
+          "summary": "We study three ways to improve reasoning with MiniCPM5-1B. First, we train two low-rank adapters on student-generated reasoning prefixes. One teacher learns from offline Claude traces, while the other reads HanReason traces in context. Combining the two updates raises single-pass accuracy from 24.32% to 30.44% on 588 Chinese MMLU-ProX-Lite questions and reduces mean thinking length from 959 to 713 tokens. Second, Tiny Giant rotates solver roles and weights completed traces by length and consistency. It reaches 36.90% accuracy, 3.40 percentage points above SiftSC, using 1.70 times as many thinking tokens. The evaluation questions also informed model selection. Third, Mosaic Decode combines learned and retrieved continuations in a tree. The project reports peak BF16 throughput of 319.79 tokens/s on an RTX 4060 Laptop GPU. We distinguish this peak from a controlled cache optimization that reproduced every output token on four prompts.",
+          "published": "2026-12-21T04:22:44Z",
+          "updated": "2026-12-21T04:22:44Z",
+          "authors": [
+            "Haofeng Guo"
+          ],
+          "categories": [
+            "cs.AI",
+            "cs.CL",
+            "cs.LG"
+          ],
+          "pdfUrl": "https://arxiv.org/pdf/2612.33985v1"
+        }
+      ]
     },
     {
       "id": "industrial-anomaly-detection",
@@ -48,7 +403,26 @@
     {
       "id": "adversarial-attacks",
       "name": "对抗攻击",
-      "papers": []
+      "papers": [
+        {
+          "id": "http://arxiv.org/abs/2612.34134v1",
+          "title": "SoK: Listen, Reason, Bypass -- Revisiting Audio CAPTCHA Security in the Era of Large Audio-Language Models",
+          "summary": "Audio CAPTCHAs provide an accessible alternative to visual CAPTCHAs, while traditional transcription-based CAPTCHAs have been broken by automatic speech recognition (ASR). Recent designs improve resistance to ASR-based attacks through adversarial interferences or reasoning-based tasks; however, the emergence of large audio-language models (LALMs) challenges these designs by combining audio perception, instruction following, and reasoning capabilities. We present the first systematic study of audio CAPTCHA security under LALM-based attacks. We formalize audio CAPTCHAs and develop a taxonomy covering transcription-based and reasoning-based designs, together with their subcategories defined by interference mechanisms, transcription targets, and reasoning logic. Guided by this taxonomy, we construct a diverse benchmark of ten audio CAPTCHA datasets and evaluate human users, ASR-based solvers, and LALM-based solvers. Our subjective human study reveals substantial differences in usability across CAPTCHA types, while our objective evaluation shows that LALMs consistently outperform ASR systems on transcription-based CAPTCHAs and can solve reasoning-based CAPTCHAs beyond the capability of pure ASR. Moreover, adversarial audio CAPTCHAs designed for ASR and perception-mismatch-based CAPTCHAs provide only limited protection against LALMs. Our findings show that existing audio CAPTCHAs are insufficient in the LALM era and call for new designs that explicitly account for large audio-language models.",
+          "published": "2026-12-21T06:40:19Z",
+          "updated": "2026-12-21T06:40:19Z",
+          "authors": [
+            "Yu Dai",
+            "Mingjie Bao",
+            "Zhenlong Man",
+            "Daizong Liu",
+            "Guangke Chen"
+          ],
+          "categories": [
+            "cs.CR"
+          ],
+          "pdfUrl": "https://arxiv.org/pdf/2612.34134v1"
+        }
+      ]
     }
   ]
 }
